@@ -1,0 +1,1 @@
+(function(f){"use strict";const t=[0,40,90,150,220,300,390,490,600],l=120,n=t[t.length-1];function u(e){return e=Math.floor(e),e>0?e<t.length?t[e]:n+(e-t.length+1)*l:0}function o(e){if(!(e>0))return 0;if(e>=n)return t.length-1+Math.floor((e-n)/l);let r=0;for(;e>=t[r+1];)r++;return r}f.ElementalRiseZones=Object.freeze({start:u,index:o,theme:e=>o(e)%6})})(window);

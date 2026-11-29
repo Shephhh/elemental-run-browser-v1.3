@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <base href="./assets/current/">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>ELEMENTAL RUN</title>
@@ -10,12 +9,21 @@
     <meta name="google-site-verification" content="COTiiA_3UexTN09oOE64Drk1NRgvieoduXjFf7jWGvE">
     <meta name="application-name" content="ELEMENTAL RUN">
     <meta name="apple-mobile-web-app-title" content="ELEMENTAL RUN">
-<meta name="elemental-run-build" content="1.89.3-gameplay-guides">
+    <meta name="elemental-run-build" content="2.19.0">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
     <script>
-      // 1.89.3 is a hard cache boundary. Remove stale workers/caches left by
+      // 2.4.0: every player starts from scratch once (progress, gold, items, unlocks, tutorials).
+      // Players with saves from older builds counted as veterans and skipped the new-player flow.
+      (function () { try { var M = 'elemental-progress-reset', V = '2.4.0', ls = window.localStorage; if (ls.getItem(M) === V) return;
+        if (navigator.webdriver && ls.getItem('elemental-qa-test-reset') !== '1') { ls.setItem(M, V); return; }
+        var keep = { 'elemental-qa-gallery': 1, 'elemental-perf-hud': 1, 'elementalRunCountryCodeV1': 1, 'elemental-qa-test-reset': 1 }, drop = [];
+        for (var i = 0; i < ls.length; i++) { var k = ls.key(i); if (k && /^elemental/.test(k) && !keep[k] && !/^elementalCurve|^elementalBase/.test(k)) drop.push(k); }
+        for (var j = 0; j < drop.length; j++) ls.removeItem(drop[j]); ls.setItem(M, V); } catch (_) {} })();
+    </script>
+    <script>
+      // 2.19.0 is a hard cache boundary. Remove stale workers/caches left by
       // older local/browser builds before their runtime can serve mixed files.
       if ('serviceWorker' in navigator && location.protocol !== 'file:') {
         navigator.serviceWorker.getRegistrations().then(function (registrations) {
@@ -33,9 +41,8 @@
     <link rel="icon" href="assets/elemental-run-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="assets/elemental-run-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=1.89.3" as="script" fetchpriority="high">
-    <link rel="preload" href="assets/textures/lava-world-floor-v3.webp?v=1.89.3" as="image" type="image/webp" fetchpriority="low">
-    <link rel="preload" href="assets/textures/water-world-floor-v3.webp?v=1.89.3" as="image" type="image/webp" fetchpriority="low">
+    <link rel="preload" href="game-runtime.js?v=2.19.0" as="script" fetchpriority="high">
+    <link rel="preload" href="vendor/fonts/fredoka-variable.woff2" as="font" type="font/woff2" crossorigin>
     <!-- Hands and run music are the only large assets needed immediately after PLAY. -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://shephhh.github.io/elemental-run-browser-v1.3/">
@@ -65,13 +72,14 @@
             "operatingSystem": "Web Browser"
         }
     </script>
-    <link rel="stylesheet" href="browser-platform.css?v=1.89.3">
-    <link rel="stylesheet" href="boot-mode-gallery.css?v=1.89.3">
-    <link rel="stylesheet" href="boot-poster-layers.css?v=1.89.3">
-    <script src="boot-poster-layers.js?v=1.89.3" defer></script>
-    <script src="boot-mode-gallery.js?v=1.89.3" defer></script>
-    <link rel="stylesheet" href="loading-minigame.css?v=1.89.3">
-<script src="poki-config.js?v=1.89.3"></script>
+    <link rel="stylesheet" href="browser-platform.css?v=2.19.0">
+    <link rel="stylesheet" href="boot-mode-gallery.css?v=2.19.0">
+    <link rel="stylesheet" href="boot-poster-layers.css?v=2.19.0">
+    <script src="boot-poster-layers.js?v=2.19.0" defer></script>
+    <script src="boot-mode-gallery.js?v=2.19.0" defer></script>
+    <link rel="stylesheet" href="loading-minigame.css?v=2.19.0">
+<script src="intro-video.js?v=2.19.0"></script>
+<script src="poki-config.js?v=2.19.0"></script>
     <script>
       // The shared website/Poki package must stay fully offline-capable on the
       // public site. Only inject Poki's SDK when poki-config detected its host.
@@ -83,53 +91,85 @@
         document.head.appendChild(pokiScript);
       }
     </script>
-    <script src="preparation-recovery.js?v=1.89.3"></script>
-    <script src="play-session.js?v=1.89.3"></script>
-    <script src="poki-bridge.js?v=1.89.3"></script>
-    <script src="poki-platform.js?v=1.89.3"></script>
+    <script src="preparation-recovery.js?v=2.19.0"></script>
+    <script src="play-session.js?v=2.19.0"></script>
+    <script src="poki-bridge.js?v=2.19.0"></script>
+    <script src="poki-platform.js?v=2.19.0"></script>
 
-<script src="platform-adapter.js?v=1.89.3"></script>
-<script src="game-config.js?v=1.89.3"></script>
-<script src="game-localization.js?v=1.89.3"></script>
-<script src="map-environments.js?v=1.89.3"></script>
-<script src="graphics-engine.js?v=1.89.3"></script>
-<script src="audio-system.js?v=1.89.3"></script>
-<script src="level-system.js?v=1.89.3"></script>
-<script src="campaign-run.js?v=1.89.3"></script>
-<link rel="stylesheet" href="campaign-run.css?v=1.89.3">
-<script src="level-ghost-system.js?v=1.89.3"></script>
-<script src="fortune-wheel.js?v=1.89.3"></script>
-<script src="tutorial-director.js?v=1.89.3"></script>
-<script src="loading-minigame.js?v=1.89.3"></script>
-<script src="lobby-onboarding.js?v=1.89.3"></script>
-<script src="lobby-rewards.js?v=1.89.3"></script>
-<script src="cube-avatar.js?v=1.89.3"></script>
-<script src="concourse-art.js?v=1.89.3"></script>
-<script src="mode-concourse.js?v=1.89.3"></script>
-<script src="lobby-hub.js?v=1.89.3"></script>
-<link rel="stylesheet" href="lobby-hub.css?v=1.89.3">
-<script src="runner-2d.js?v=1.89.3"></script>
-<link rel="stylesheet" href="runner-2d.css?v=1.89.3">
-<script src="surf-architecture.js?v=1.89.3"></script>
-<script src="cohesive-tree-canopy.js?v=1.89.3"></script>
-<script src="procedural-tree-study.js?v=1.89.3"></script>
-<script src="surf-biomes.js?v=1.89.3"></script>
-<script src="surf-stages.js?v=1.89.3"></script>
-<script src="surf-maps.js?v=1.89.3"></script>
-<script src="surf-shelters.js?v=1.89.3"></script>
-<script src="surf-course-polish.js?v=1.89.3"></script>
-<script src="surf-physics.js?v=1.89.3"></script>
-<script src="surf-effects.js?v=1.89.3"></script>
-<script src="surf-run.js?v=1.89.3"></script>
-<script src="obby-course.js?v=1.89.3"></script>
-<script src="party-race.js?v=1.89.3"></script>
-<script src="obby-art.js?v=1.89.3"></script>
-<script src="obby-interface.js?v=1.89.3"></script>
-<script src="party-environment.js?v=1.89.3"></script>
-<script src="obby-run.js?v=1.89.3"></script>
-<script src="troll-obby.js?v=1.89.3"></script>
-<link rel="stylesheet" href="obby-run.css?v=1.89.3">
-<link rel="stylesheet" href="surf-run.css?v=1.89.3">
+<script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=2.19.0";s.async=false;document.head.appendChild(s);})();</script>
+<script src="platform-adapter.js?v=2.19.0"></script>
+<script src="game-config.js?v=2.19.0"></script>
+<script src="game-localization.js?v=2.19.0"></script>
+<script src="map-environments.js?v=2.19.0"></script>
+<script src="graphics-engine.js?v=2.19.0"></script>
+<script src="mobile-input.js?v=2.19.0"></script>
+<script src="audio-system.js?v=2.19.0"></script>
+<script src="level-system.js?v=2.19.0"></script>
+<script src="campaign-run.js?v=2.19.0"></script>
+<link rel="stylesheet" href="campaign-run.css?v=2.19.0">
+<script src="level-ghost-system.js?v=2.19.0"></script>
+<script src="fortune-wheel.js?v=2.19.0"></script>
+<script src="tutorial-director.js?v=2.19.0"></script>
+<script src="loading-minigame.js?v=2.19.0"></script>
+<script src="lobby-onboarding.js?v=2.19.0"></script>
+<script src="lobby-rewards.js?v=2.19.0"></script>
+<script src="cube-avatar.js?v=2.19.0"></script>
+<script src="avatar-style.js?v=2.19.0"></script>
+<script src="guide-hand.js?v=2.19.0"></script>
+<script src="first-route.js?v=2.19.0"></script>
+<script src="dont-leave.js?v=2.19.0"></script>
+<script src="player-progress.js?v=2.19.0"></script>
+<script src="concourse-art.js?v=2.19.0"></script>
+<script src="mode-concourse.js?v=2.19.0"></script>
+<script src="lobby-hub.js?v=2.19.0"></script>
+<link rel="stylesheet" href="lobby-hub.css?v=2.19.0">
+<script src="runner-2d.js?v=2.19.0"></script>
+<script src="rise-zones.js?v=2.19.0"></script>
+<script src="rise-mechanisms.js?v=2.19.0"></script>
+<script src="rise-falling-rocks.js?v=2.19.0"></script>
+<script src="rise-course.js?v=2.19.0"></script>
+<script src="rise-rockets.js?v=2.19.0"></script>
+<script src="rise-backdrop.js?v=2.19.0"></script>
+<script src="rise-render.js?v=2.19.0"></script>
+<script src="character-indicator.js?v=2.19.0"></script>
+<script src="rise-run.js?v=2.19.0"></script>
+<script src="rise-sound-events.js?v=2.19.0"></script>
+<script src="canvas-mode-ui.js?v=2.19.0"></script>
+<script src="rise-debug.js?v=2.19.0"></script>
+<link rel="stylesheet" href="canvas-mode-ui.css?v=2.19.0">
+<link rel="stylesheet" href="player-progress.css?v=2.19.0">
+<link rel="stylesheet" href="guide-hand.css?v=2.19.0">
+<link rel="stylesheet" href="rise-run.css?v=2.19.0">
+<link rel="stylesheet" href="runner-2d.css?v=2.19.0">
+<script src="surf-architecture.js?v=2.19.0"></script>
+<script src="cohesive-tree-canopy.js?v=2.19.0"></script>
+<script src="procedural-tree-study.js?v=2.19.0"></script>
+<script src="surf-biomes.js?v=2.19.0"></script>
+<script src="surf-stages.js?v=2.19.0"></script>
+<script src="surf-maps.js?v=2.19.0"></script>
+<script src="surf-shelters.js?v=2.19.0"></script>
+<script src="surf-course-polish.js?v=2.19.0"></script>
+<script src="surf-physics.js?v=2.19.0"></script>
+<script src="surf-effects.js?v=2.19.0"></script>
+<script src="surf-race.js?v=2.19.0"></script>
+<script src="surf-fx.js?v=2.19.0"></script>
+<script src="surf-vista.js?v=2.19.0"></script>
+<script src="surf-run.js?v=2.19.0"></script>
+<script src="obby-course.js?v=2.19.0"></script>
+<script src="party-race.js?v=2.19.0"></script>
+<script src="obby-art.js?v=2.19.0"></script>
+<script src="obby-interface.js?v=2.19.0"></script>
+<script src="party-environment.js?v=2.19.0"></script>
+<script src="party-fx.js?v=2.19.0"></script>
+<script src="party-tutorial.js?v=2.19.0"></script>
+<script src="obby-run.js?v=2.19.0"></script>
+<script src="troll-obby.js?v=2.19.0"></script>
+<script src="world-kit.js?v=2.19.0"></script>
+<script src="world-props.js?v=2.19.0"></script>
+<script src="roadside-scenery.js?v=2.19.0"></script>
+<script src="world-atmosphere.js?v=2.19.0"></script>
+<link rel="stylesheet" href="obby-run.css?v=2.19.0">
+<link rel="stylesheet" href="surf-run.css?v=2.19.0">
     <!-- Three.js r185.1 uses its official ESM build/addons. The module bridge at
          the end of body restores the existing global THREE/IIFE contract without
          introducing a bundler or allowing runtime execution before Three is ready. -->
@@ -160,42 +200,42 @@
             font-style: normal;
             font-weight: 600;
             font-display: swap;
-            src: url('vendor/fonts/orbitron-600.ttf') format('truetype');
+            src: url('vendor/fonts/orbitron-600.woff2') format('woff2');
         }
         @font-face {
             font-family: 'Orbitron';
             font-style: normal;
             font-weight: 700;
             font-display: swap;
-            src: url('vendor/fonts/orbitron-700.ttf') format('truetype');
+            src: url('vendor/fonts/orbitron-700.woff2') format('woff2');
         }
         @font-face {
             font-family: 'Orbitron';
             font-style: normal;
             font-weight: 900;
             font-display: swap;
-            src: url('vendor/fonts/orbitron-900.ttf') format('truetype');
+            src: url('vendor/fonts/orbitron-900.woff2') format('woff2');
         }
         @font-face {
             font-family: 'Rajdhani';
             font-style: normal;
             font-weight: 500;
             font-display: swap;
-            src: url('vendor/fonts/rajdhani-500.ttf') format('truetype');
+            src: url('vendor/fonts/rajdhani-500.woff2') format('woff2');
         }
         @font-face {
             font-family: 'Rajdhani';
             font-style: normal;
             font-weight: 600;
             font-display: swap;
-            src: url('vendor/fonts/rajdhani-600.ttf') format('truetype');
+            src: url('vendor/fonts/rajdhani-600.woff2') format('woff2');
         }
         @font-face {
             font-family: 'Rajdhani';
             font-style: normal;
             font-weight: 700;
             font-display: swap;
-            src: url('vendor/fonts/rajdhani-700.ttf') format('truetype');
+            src: url('vendor/fonts/rajdhani-700.woff2') format('woff2');
         }
         body { margin: 0; overflow: hidden; font-family: 'Segoe UI', sans-serif; background-color: #02010a; user-select: none; }
         #ui {
@@ -821,7 +861,7 @@
             cursor: var(--menu-cursor);
         }
         #loading-screen {
-            background: #111831 url("elemental run icons/elemental-menu-background.png") center center / cover no-repeat;
+            background: #111831 url("elemental run icons/elemental-menu-background.webp") center center / cover no-repeat;
         }
         #pause-screen {
             flex-direction: column;
@@ -1170,7 +1210,7 @@
             padding: 0;
             box-sizing: border-box;
             overflow: hidden;
-            background: #111831 url("elemental run icons/elemental-menu-background.png") center center / cover no-repeat;
+            background: #111831 url("elemental run icons/elemental-menu-background.webp") center center / cover no-repeat;
             font-family: 'Orbitron', 'Rajdhani', sans-serif;
             cursor: var(--menu-cursor);
         }
@@ -5279,6 +5319,7 @@
             .wallet-fx-coin { display: none; }
         }
     </style>
+<link rel="stylesheet" href="mobile-play.css?v=2.19.0">
 </head>
 <body>
 
@@ -5323,7 +5364,7 @@
         startedAt: startedAt,
         claimed: false,
         runtimeLoaded: false,
-        build: '1.26.0-poki-surf',
+        build: '2.19.0',
         fail: function (message) {
             clearInterval(heartbeatTimer);
             paint(18, 'STARTUP ERROR', message || 'Game code could not be loaded.');
@@ -6018,7 +6059,7 @@
                 <div id="menu-settings-root" class="menu-settings settings-hub" aria-live="polite"></div>
             </section>
         </div>
-        <div class="menu-version-tag" aria-hidden="true">v1.89.3</div>
+        <div class="menu-version-tag" aria-hidden="true">v2.19.0</div>
     </div>
 </div>
 <div id="pause-screen">
@@ -6172,7 +6213,12 @@
 </div>
 
 <script type="module" id="elemental-three-runtime-bootstrap">
-    import './vendor/three-r185-bridge.js?v=1.89.3';
+    import './vendor/three-r185-bridge.js?v=2.19.0';
+    // Remake core (event bus, pools, resource scopes) -> window.ElementalCore,
+    // available before game-runtime.js runs.
+    import './src/core/index.js?v=2.19.0';
+    // One-modal-at-a-time overlay manager (remake M3.3).
+    import './src/ui/overlay-manager.js?v=2.19.0';
 
     const loadOrderedClassicScript = (src, id) => new Promise((resolve, reject) => {
         const script = document.createElement('script');
@@ -6185,9 +6231,9 @@
     });
 
     try {
-        await loadOrderedClassicScript('curved-path-system.js?v=1.89.3', 'elemental-curved-path-runtime');
+        await loadOrderedClassicScript('curved-path-system.js?v=2.19.0', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=1.89.3', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=2.19.0', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);
