@@ -24,27 +24,14 @@ jobs:
       - name: Check out game files
         uses: actions/checkout@v4
         with:
-          lfs: true
+          lfs: false
 
       - name: Prepare static game
         shell: bash
         run: |
+          # Publish the whole release tree (the old file list missed every game script).
           mkdir -p _site
-          cp -R \
-            index.html \
-            browser-config.js \
-            browser-platform.js \
-            browser-platform.css \
-            manifest.webmanifest \
-            robots.txt \
-            sitemap.xml \
-            ads.txt \
-            service-worker.js \
-            assets \
-            "elemental run icons" \
-            vendor \
-            .nojekyll \
-            _site/
+          tar --exclude=./.git --exclude=./.github --exclude=./_site -cf - . | tar -xf - -C _site
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
