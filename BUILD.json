@@ -1,10 +1,10 @@
 {
-  "version": "2.71.0",
+  "version": "2.72.0",
   "platform": "web+poki",
   "three": "0.185.1",
   "sourceBuild": "1.91.3-remake-m0-m7-slice1",
   "visualStyle": "standard",
   "assetCompression": "meshopt+webp-color-q94-98+unchanged-pbr+stand-lod+hat-lod+mp3-vbr-q4",
-  "builtAt": "2026-12-12T10:36:39Z",
+  "builtAt": "2026-12-12T11:05:45Z",
   "remake": "M0-M1, M2.1-M2.6, M3.1-M3.3, M4.1, M5.1-M5.2, M6.0-M6.1, M7.1-M7.2 (docs/REMAKE_ROADMAP.md)"
 }
