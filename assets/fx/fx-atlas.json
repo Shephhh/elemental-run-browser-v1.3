@@ -1,0 +1,22 @@
+{
+ "grid": 4,
+ "cell": 128,
+ "names": [
+  "circle_05",
+  "circle_02",
+  "star_06",
+  "star_04",
+  "star_09",
+  "magic_05",
+  "smoke_07",
+  "smoke_04",
+  "dirt_02",
+  "flare_01",
+  "trace_01",
+  "twirl_02",
+  "slash_04",
+  "symbol_01",
+  "symbol_02",
+  "scratch_01"
+ ]
+}

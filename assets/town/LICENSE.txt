@@ -1,0 +1,10 @@
+Elemental Town 3D Assets — CC0 1.0 Universal (Public Domain)
+All .glb models in assets/town/ are CC0 Public Domain assets created by:
+- Kenney (https://kenney.nl) — Mini Characters, Fantasy Town Kit, Furniture Kit, Food Kit, Mini Market, Mini Arcade, Cube Pets
+- Quaternius (https://quaternius.com) — Medieval Village Pack, House Interior Pack, Modular Dungeon Pack, RPG Items Pack, Ultimate Animated Knight
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)
+
+Additional CC0 1.0 interior props in assets/town/interior/ sourced from:
+- Kenney (Furniture Kit, Food Kit, Retro Fantasy Kit, Mini Dungeon Kit, Holiday, Graveyard, Survival, Platformer, Pirate) via github.com/shorepine/kenney (CC0 1.0)
+- Quaternius (RPG Items Pack, Medieval Weapons Pack, Crops Pack, Modular Dungeon Pack) via github.com/trebeljahr/quaternius-showcase (CC0 1.0)
+

@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
     <title>ELEMENTAL RUN</title>
     <meta name="description" content="Play ELEMENTAL RUN in your browser. Dodge traffic, jump hazards, collect gold, unlock upgrades, and survive fast neon endless runner maps.">
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
     <meta name="google-site-verification" content="COTiiA_3UexTN09oOE64Drk1NRgvieoduXjFf7jWGvE">
     <meta name="application-name" content="ELEMENTAL RUN">
     <meta name="apple-mobile-web-app-title" content="ELEMENTAL RUN">
-    <meta name="elemental-run-build" content="3.2.0">
+    <meta name="elemental-run-build" content="14.0.0">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
@@ -36,12 +36,13 @@
         }).catch(function () {});
       }
     </script>
-    <meta name="theme-color" content="#071323">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#15324f">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a1c2f">
     <link rel="canonical" href="https://shephhh.github.io/elemental-run-browser-v1.3/">
     <link rel="icon" href="assets/elemental-run-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="assets/elemental-run-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=3.2.0" as="script" fetchpriority="high">
+    <link rel="preload" href="game-runtime.js?v=14.0.0" as="script" fetchpriority="high">
     <link rel="preload" href="vendor/fonts/fredoka-variable.woff2" as="font" type="font/woff2" crossorigin>
     <!-- Hands and run music are the only large assets needed immediately after PLAY. -->
     <meta property="og:type" content="website">
@@ -72,14 +73,14 @@
             "operatingSystem": "Web Browser"
         }
     </script>
-    <link rel="stylesheet" href="browser-platform.css?v=3.2.0">
-    <link rel="stylesheet" href="boot-mode-gallery.css?v=3.2.0">
-    <link rel="stylesheet" href="boot-poster-layers.css?v=3.2.0">
-    <script src="boot-poster-layers.js?v=3.2.0" defer></script>
-    <script src="boot-mode-gallery.js?v=3.2.0" defer></script>
-    <link rel="stylesheet" href="loading-minigame.css?v=3.2.0">
-<script src="intro-video.js?v=3.2.0"></script>
-<script src="poki-config.js?v=3.2.0"></script>
+    <link rel="stylesheet" href="browser-platform.css?v=14.0.0">
+    <link rel="stylesheet" href="boot-mode-gallery.css?v=14.0.0">
+    <link rel="stylesheet" href="boot-poster-layers.css?v=14.0.0">
+    <script src="boot-poster-layers.js?v=14.0.0" defer></script>
+    <script src="boot-mode-gallery.js?v=14.0.0" defer></script>
+    <link rel="stylesheet" href="loading-minigame.css?v=14.0.0">
+<script src="intro-video.js?v=14.0.0"></script>
+<script src="poki-config.js?v=14.0.0"></script>
     <script>
       // The shared website/Poki package must stay fully offline-capable on the
       // public site. Only inject Poki's SDK when poki-config detected its host.
@@ -91,24 +92,27 @@
         document.head.appendChild(pokiScript);
       }
     </script>
-    <script src="preparation-recovery.js?v=3.2.0"></script>
-    <script src="play-session.js?v=3.2.0"></script>
-    <script src="poki-bridge.js?v=3.2.0"></script>
-    <script src="poki-platform.js?v=3.2.0"></script>
+    <script src="preparation-recovery.js?v=14.0.0"></script>
+    <script src="play-session.js?v=14.0.0"></script>
+    <script src="poki-bridge.js?v=14.0.0"></script>
+    <script src="poki-platform.js?v=14.0.0"></script>
 
-<script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=3.2.0";s.async=false;document.head.appendChild(s);})();</script>
-<link rel="stylesheet" href="campaign-run.css?v=3.2.0">
-<link rel="stylesheet" href="lobby-hub.css?v=3.2.0">
-<link rel="stylesheet" href="canvas-mode-ui.css?v=3.2.0">
-<link rel="stylesheet" href="rise-upgrade-shelf.css?v=3.2.0">
-<link rel="stylesheet" href="rise-perks.css?v=3.2.0">
-<link rel="stylesheet" href="player-progress.css?v=3.2.0">
-<link rel="stylesheet" href="guide-hand.css?v=3.2.0">
-<link rel="stylesheet" href="rise-run.css?v=3.2.0">
-<link rel="stylesheet" href="runner-2d.css?v=3.2.0">
-<link rel="stylesheet" href="obby-run.css?v=3.2.0">
-<link rel="stylesheet" href="party-show.css?v=3.2.0">
-<link rel="stylesheet" href="surf-run.css?v=3.2.0">
+<script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=14.0.0";s.async=false;document.head.appendChild(s);})();</script>
+<link rel="stylesheet" href="campaign-run.css?v=14.0.0">
+<link rel="stylesheet" href="lobby-hub.css?v=14.0.0">
+<link rel="stylesheet" href="town-speech.css?v=14.0.0">
+<link rel="stylesheet" href="town-ui.css?v=14.0.0">
+<link rel="stylesheet" href="town-stickers.css?v=14.0.0">
+<link rel="stylesheet" href="canvas-mode-ui.css?v=14.0.0">
+<link rel="stylesheet" href="rise-upgrade-shelf.css?v=14.0.0">
+<link rel="stylesheet" href="rise-perks.css?v=14.0.0">
+<link rel="stylesheet" href="player-progress.css?v=14.0.0">
+<link rel="stylesheet" href="guide-hand.css?v=14.0.0">
+<link rel="stylesheet" href="rise-run.css?v=14.0.0">
+<link rel="stylesheet" href="runner-2d.css?v=14.0.0">
+<link rel="stylesheet" href="obby-run.css?v=14.0.0">
+<link rel="stylesheet" href="party-show.css?v=14.0.0">
+<link rel="stylesheet" href="surf-run.css?v=14.0.0">
     <!-- Three.js r185.1 uses its official ESM build/addons. The module bridge at
          the end of body restores the existing global THREE/IIFE contract without
          introducing a bundler or allowing runtime execution before Three is ready. -->
@@ -5263,9 +5267,52 @@
             .wallet-fx-coin { display: none; }
         }
     </style>
-<link rel="stylesheet" href="mobile-play.css?v=3.2.0">
+<link rel="stylesheet" href="hud-kit.css?v=14.0.0">
+<link rel="stylesheet" href="mobile-play.css?v=14.0.0">
+<style>
+#fps-counter-pill:not([hidden]){
+ position:fixed;top:max(12px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));
+ z-index:30000;pointer-events:none;padding:5px 10px;border-radius:20px;background:#081c30dd;
+ color:#bcffd9;font:700 13px/1.2 system-ui;font-variant-numeric:tabular-nums
+}
+body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{
+ animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important
+}
+body.reduce-motion .rise-mode-card:hover,body.reduce-motion .rise-mode-card:hover img{transform:none}
+.rise-mode-card:disabled{filter:grayscale(1);opacity:.58;cursor:default}
+#pause-settings-panel,#menu-settings-dialog,.settings-hub .settings-card,.settings-hub .settings-row{
+ border-radius:14px!important;font-variant-numeric:tabular-nums
+}
+.settings-hub button{transition:transform .16s ease-out,background-color .16s ease-out}
+.settings-hub button:active{transform:scale(.97)!important}
+.settings-hub .settings-option-btn,.settings-hub .settings-back-btn{border-radius:10px}
+body #menu-dialog-layer #menu-settings-root .settings-card-desc,
+body #pause-settings-root .settings-card-desc{display:block!important;margin-top:5px;color:#a6e1ff;font:600 14px/1.25 system-ui}
+.settings-hub .settings-panel-head{padding-right:42px}
+.settings-hub .settings-row{grid-template-columns:minmax(125px,1fr) minmax(0,3fr);padding:10px 13px}
+.settings-hub .settings-options{flex-wrap:nowrap;gap:6px}
+.settings-hub .settings-option-btn{min-width:0;padding:0 9px;font:700 14px/1.1 Fredoka,system-ui}
+.settings-hub .settings-toggle{min-width:88px}
+@media(max-width:700px){
+ body #pause-settings-panel.is-open{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:94vw;max-height:90dvh;padding:14px;align-content:start}
+ body .settings-hub .settings-panel-head{padding-right:32px;gap:6px}
+ body .settings-hub .settings-title{font:700 15px/1.1 Fredoka,system-ui;letter-spacing:0;overflow-wrap:anywhere}
+ body .settings-hub .settings-back-btn{font:700 12px/1.1 Fredoka,system-ui;padding:6px;min-width:0}
+ body #menu-dialog-layer #menu-settings-root .settings-grid,body .settings-hub .settings-grid{grid-template-columns:1fr!important;padding-top:28px}
+ body .settings-hub .settings-card{min-height:72px;padding:10px;grid-template-columns:44px minmax(0,1fr)}
+ body .settings-hub .settings-card-icon{width:42px;height:42px}
+ body .settings-hub .settings-row{grid-template-columns:minmax(0,1fr) auto;gap:6px;padding:9px}
+ body .settings-hub .settings-row:has(.settings-options button+button),body .settings-hub .settings-row:has(.settings-slider-wrap){grid-template-columns:1fr}
+ body .settings-hub .settings-options:has([data-setting=graphicsQuality]){display:grid;grid-template-columns:1fr 1fr}
+ body .settings-hub .settings-option-btn{font:700 13px/1.15 Fredoka,system-ui;padding:4px 8px;min-height:36px}
+ body .settings-hub .settings-row-label{font-size:12px}
+ body .settings-hub .settings-options:has([data-setting=resolutionScale]){flex-wrap:nowrap!important}
+ body .settings-hub .settings-options [data-setting=resolutionScale]{flex:1 1 auto!important}
+}
+</style>
 </head>
 <body>
+    <div id="fps-counter-pill" hidden>FPS</div>
 
 <div id="loading-screen">
     <div class="loading-card">
@@ -5308,7 +5355,7 @@
         startedAt: startedAt,
         claimed: false,
         runtimeLoaded: false,
-        build: '3.2.0',
+        build: '3.9.0',
         fail: function (message) {
             clearInterval(heartbeatTimer);
             paint(18, 'STARTUP ERROR', message || 'Game code could not be loaded.');
@@ -5677,10 +5724,10 @@
                 <div class="menu-dialog-head">
                     <div class="menu-shop-tabs" role="tablist" aria-label="Equipment shop">
                         <button id="menu-upgrades-tab" class="menu-shop-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="menu-upgrades-pane">
-                            <span class="menu-shop-tab-icon" aria-hidden="true">⇈</span><span data-i18n="upgrades">UPGRADES</span>
+                            <svg class="menu-shop-tab-icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="m4 12 8-8 8 8M4 20l8-8 8 8"/></svg><span data-i18n="upgrades">UPGRADES</span>
                         </button>
                         <button id="menu-hands-tab" class="menu-shop-tab" type="button" role="tab" aria-selected="false" aria-controls="menu-hands-pane">
-                            <span class="menu-shop-tab-icon is-hand" aria-hidden="true">◆</span><span data-i18n="hands">HANDS</span>
+                            <svg class="menu-shop-tab-icon is-hand" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M6 21v-3l-4-7q0-3 3-1l2 2V5q1-3 3 0v5h1V3q1-3 3 0v7h1V5q1-3 3 0v6h1V8q2-3 3 0v6l-3 4v3z"/></svg><span data-i18n="hands">HANDS</span>
                         </button>
                     </div>
                     <button class="menu-dialog-close" type="button" aria-label="Kapat">x</button>
@@ -6035,7 +6082,7 @@
                 <div id="menu-settings-root" class="menu-settings settings-hub" aria-live="polite"></div>
             </section>
         </div>
-        <div class="menu-version-tag" aria-hidden="true">v3.2.0</div>
+        <div class="menu-version-tag" aria-hidden="true">v3.6.0</div>
     </div>
 </div>
 <div id="pause-screen">
@@ -6100,9 +6147,9 @@
 </div>
 
 <div id="ui">
-    <div id="score-container"><span id="hud-score-label">Puan</span>: <span id="current-score">0</span></div>
-    <div id="coin-container"><span id="hud-gold-label">Altın</span>: <span id="coin-count">0</span></div>
-    <div id="speed-indicator"><span id="hud-speed-label">Hız</span>: <span id="speed-value">0</span> km/h</div>
+    <div id="score-container"><span id="hud-score-label">Puan</span> <span id="current-score">0</span></div>
+    <div id="coin-container"><span id="hud-gold-label">Altın</span> <span id="coin-count">0</span></div>
+    <div id="speed-indicator"><span id="hud-speed-label">Hız</span> <span id="speed-value">0</span> km/h</div>
     <div id="shield-bar">KALKAN AKTİF: <span id="shield-time">5.0</span>s</div>
     <p id="hud-controls">Fare: Bakış | A/D: Yan | Boşluk: Zıpla | Scroll Basılı: Glide | Çift Scroll: Double Jump | <strong>C: Kay</strong></p>
 <p id="info-text">1000 puandan sonra her 10000 puanda yol genişler.</p>
@@ -6190,95 +6237,129 @@
 
 <!-- 3.2.0 Web Fit: the game scripts load after the loading card is on screen (they used to sit in <head> and kept the page blank
      for 4-12 s on slow connections). Same order, still synchronous, still before the runtime bootstrap module. -->
-<script src="platform-adapter.js?v=3.2.0"></script>
-<script src="game-config.js?v=3.2.0"></script>
-<script>(function(){var C=["en","it","es-ES","fr","de","ar","pt-BR","da","nl","zh-Hant","ko","pl","no","ro","th","uk","el","sv","zh-Hans","bg","id","fi","ja","es-419","hu","pt-PT","ru","tr","vi","cs"],LA=["AR","BO","CL","CO","CR","CU","DO","EC","SV","GT","HN","MX","NI","PA","PY","PE","PR","UY","VE"],c='en';function tag(t){t=String(t||'').trim().replace('_','-');if(!t)return null;var p=t.split('-'),b=p[0].toLowerCase(),r='';for(var i=1;i<p.length;i++)if(/^[A-Za-z]{2}$/.test(p[i])&&p[i].toLowerCase()!==b){r=p[i].toUpperCase();break;}if(b==='zh')return /hant/i.test(t)||r==='TW'||r==='HK'||r==='MO'?'zh-Hant':'zh-Hans';if(b==='es')return LA.indexOf(r)>=0?'es-419':'es-ES';if(b==='pt')return r==='PT'?'pt-PT':'pt-BR';if(b==='nb'||b==='nn')return 'no';for(var j=0;j<C.length;j++)if(C[j].toLowerCase()===b)return C[j];return null;}try{var s=JSON.parse(localStorage.getItem("elemental-run-steam-menu-state-v1")||'null');if(s){var x=s.language||'en';c=C.indexOf(x)>=0?x:(tag(x)||'en');}else{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var k=0;k<ls.length;k++){var d=tag(ls[k]);if(d){c=d;break;}}}}catch(e){}if(c!=='en'&&C.indexOf(c)>=0)document.write('<script src="assets/lang/'+c+'.js?v=3.2.0"><\/script>');})();</script>
-<script src="game-localization.js?v=3.2.0"></script>
-<script src="map-environments.js?v=3.2.0"></script>
-<script src="render-tuning.js?v=3.2.0"></script>
-<script src="graphics-engine.js?v=3.2.0"></script>
-<script src="mobile-input.js?v=3.2.0"></script>
-<script src="audio-system.js?v=3.2.0"></script>
-<script src="level-system.js?v=3.2.0"></script>
-<script src="campaign-run.js?v=3.2.0"></script>
-<script src="level-ghost-system.js?v=3.2.0"></script>
-<script src="fortune-wheel.js?v=3.2.0"></script>
-<script src="tutorial-director.js?v=3.2.0"></script>
-<script src="loading-minigame.js?v=3.2.0"></script>
-<script src="lobby-onboarding.js?v=3.2.0"></script>
-<script src="lobby-rewards.js?v=3.2.0"></script>
-<script src="cube-avatar.js?v=3.2.0"></script>
-<script src="avatar-style.js?v=3.2.0"></script>
-<script src="guide-hand.js?v=3.2.0"></script>
-<script src="first-route.js?v=3.2.0"></script>
-<script src="player-skill.js?v=3.2.0"></script>
-<script src="journey.js?v=3.2.0"></script>
-<script src="glasses-gift.js?v=3.2.0"></script>
-<script src="dont-leave.js?v=3.2.0"></script>
-<script src="player-progress.js?v=3.2.0"></script>
-<script src="concourse-art.js?v=3.2.0"></script>
-<script src="mode-concourse.js?v=3.2.0"></script>
-<script src="lobby-hub.js?v=3.2.0"></script>
-<script src="runner-2d.js?v=3.2.0"></script>
-<script src="rise-zones.js?v=3.2.0"></script>
-<script src="rise-mechanisms.js?v=3.2.0"></script>
-<script src="rise-falling-rocks.js?v=3.2.0"></script>
-<script src="rise-course.js?v=3.2.0"></script>
-<script src="rise-rockets.js?v=3.2.0"></script>
-<script src="rise-backdrop.js?v=3.2.0"></script>
-<script src="rise-render.js?v=3.2.0"></script>
-<script src="character-indicator.js?v=3.2.0"></script>
-<script src="rise-upgrades.js?v=3.2.0"></script>
-<script src="rise-perks.js?v=3.2.0"></script>
-<script src="rise-run.js?v=3.2.0"></script>
-<script src="rise-sound-events.js?v=3.2.0"></script>
-<script src="canvas-mode-ui.js?v=3.2.0"></script>
-<script src="rise-upgrade-shelf.js?v=3.2.0"></script>
-<script src="rise-debug.js?v=3.2.0"></script>
-<script src="surf-architecture.js?v=3.2.0"></script>
-<script src="cohesive-tree-canopy.js?v=3.2.0"></script>
-<script src="procedural-tree-study.js?v=3.2.0"></script>
-<script src="surf-biomes.js?v=3.2.0"></script>
-<script src="surf-stages.js?v=3.2.0"></script>
-<script src="surf-maps.js?v=3.2.0"></script>
-<script src="surf-shelters.js?v=3.2.0"></script>
-<script src="surf-course-polish.js?v=3.2.0"></script>
-<script src="surf-physics.js?v=3.2.0"></script>
-<script src="surf-effects.js?v=3.2.0"></script>
-<script src="surf-race.js?v=3.2.0"></script>
-<script src="surf-fx.js?v=3.2.0"></script>
-<script src="surf-vista.js?v=3.2.0"></script>
-<script src="surf-run.js?v=3.2.0"></script>
-<script src="obby-course.js?v=3.2.0"></script>
-<script src="party-race.js?v=3.2.0"></script>
-<script src="obby-art.js?v=3.2.0"></script>
-<script src="obby-interface.js?v=3.2.0"></script>
-<script src="party-environment.js?v=3.2.0"></script>
-<script src="troll-lagoon.js?v=3.2.0"></script>
-<script src="troll-workshop.js?v=3.2.0"></script>
-<script src="party-studio.js?v=3.2.0"></script>
-<script src="party-fx.js?v=3.2.0"></script>
-<script src="party-tracks.js?v=3.2.0"></script>
-<script src="party-games.js?v=3.2.0"></script>
-<script src="party-rivals.js?v=3.2.0"></script>
-<script src="party-progress.js?v=3.2.0"></script>
-<script src="party-rounds.js?v=3.2.0"></script>
-<script src="party-show.js?v=3.2.0"></script>
-<script src="party-tutorial.js?v=3.2.0"></script>
-<script src="obby-run.js?v=3.2.0"></script>
-<script src="party-run.js?v=3.2.0"></script>
-<script src="troll-obby.js?v=3.2.0"></script>
-<script src="world-kit.js?v=3.2.0"></script>
-<script src="world-props.js?v=3.2.0"></script>
-<script src="roadside-scenery.js?v=3.2.0"></script>
-<script src="world-atmosphere.js?v=3.2.0"></script>
+<script src="platform-adapter.js?v=14.0.0"></script>
+<script src="game-config.js?v=14.0.0"></script>
+<script>(function(){var C=["en","it","es-ES","fr","de","ar","pt-BR","da","nl","zh-Hant","ko","pl","no","ro","th","uk","el","sv","zh-Hans","bg","id","fi","ja","es-419","hu","pt-PT","ru","tr","vi","cs"],LA=["AR","BO","CL","CO","CR","CU","DO","EC","SV","GT","HN","MX","NI","PA","PY","PE","PR","UY","VE"],c='en';function tag(t){t=String(t||'').trim().replace('_','-');if(!t)return null;var p=t.split('-'),b=p[0].toLowerCase(),r='';for(var i=1;i<p.length;i++)if(/^[A-Za-z]{2}$/.test(p[i])&&p[i].toLowerCase()!==b){r=p[i].toUpperCase();break;}if(b==='zh')return /hant/i.test(t)||r==='TW'||r==='HK'||r==='MO'?'zh-Hant':'zh-Hans';if(b==='es')return LA.indexOf(r)>=0?'es-419':'es-ES';if(b==='pt')return r==='PT'?'pt-PT':'pt-BR';if(b==='nb'||b==='nn')return 'no';for(var j=0;j<C.length;j++)if(C[j].toLowerCase()===b)return C[j];return null;}try{var s=JSON.parse(localStorage.getItem("elemental-run-steam-menu-state-v1")||'null');if(s){var x=s.language||'en';c=C.indexOf(x)>=0?x:(tag(x)||'en');}else{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var k=0;k<ls.length;k++){var d=tag(ls[k]);if(d){c=d;break;}}}}catch(e){}if(c!=='en'&&C.indexOf(c)>=0)document.write('<script src="assets/lang/'+c+'.js?v=14.0.0"><\/script>');})();</script>
+<script src="game-localization.js?v=14.0.0"></script>
+<script src="map-environments.js?v=14.0.0"></script>
+<script src="render-tuning.js?v=14.0.0"></script>
+<script src="graphics-engine.js?v=14.0.0"></script>
+<script src="mobile-input.js?v=14.0.0"></script>
+<script src="audio-system.js?v=14.0.0"></script>
+<script src="level-system.js?v=14.0.0"></script>
+<script src="campaign-run.js?v=14.0.0"></script>
+<script src="level-ghost-system.js?v=14.0.0"></script>
+<script src="fortune-wheel.js?v=14.0.0"></script>
+<script src="tutorial-director.js?v=14.0.0"></script>
+<script src="loading-minigame.js?v=14.0.0"></script>
+<script src="lobby-onboarding.js?v=14.0.0"></script>
+<script src="lobby-rewards.js?v=14.0.0"></script>
+<script src="cube-avatar.js?v=14.0.0"></script>
+<script src="avatar-style.js?v=14.0.0"></script>
+<script src="guide-hand.js?v=14.0.0"></script>
+<script src="first-route.js?v=14.0.0"></script>
+<script src="player-skill.js?v=14.0.0"></script>
+<script src="journey.js?v=14.0.0"></script>
+<script src="glasses-gift.js?v=14.0.0"></script>
+<script src="dont-leave.js?v=14.0.0"></script>
+<script src="player-progress.js?v=14.0.0"></script>
+<script src="concourse-art.js?v=14.0.0"></script>
+<script src="mode-concourse.js?v=14.0.0"></script>
+<script src="town-layout.js?v=14.0.0"></script>
+<script src="town-art.js?v=14.0.0"></script>
+<script src="town-symbols.js?v=14.0.0"></script>
+<template id="town-entry-scripts">
+<script src="town-halls.js?v=14.0.0"></script>
+    <script src="town-landmarks.js?v=14.0.0"></script>
+<script src="town-world.js?v=14.0.0"></script>
+<script src="town-architecture.js?v=14.0.0"></script>
+<script src="town-gardens.js?v=14.0.0"></script>
+<script src="town-quarters.js?v=14.0.0"></script>
+<script src="town-assets.js?v=14.0.0"></script>
+<script src="town-game-session.js?v=14.0.0"></script>
+<script src="town-games/core-art.js"></script>
+<script src="town-games/core-canvas.js?v=14.0.0"></script>
+<script src="town-games/core-tutorial.js?v=14.0.0"></script>
+<script src="town-games/core-audio.js?v=14.0.0"></script>
+<script src="town-minigames.js?v=14.0.0"></script>
+<script src="town-games/tea.js?v=14.0.0"></script>
+<script src="town-games/music.js?v=14.0.0"></script>
+<script src="town-games/workshop.js?v=14.0.0"></script>
+<script src="town-games/bakery.js?v=14.0.0"></script>
+<script src="town-games/post.js?v=14.0.0"></script>
+<script src="town-games/inn.js?v=14.0.0"></script>
+<script src="town-games/greenhouse.js?v=14.0.0"></script>
+<script src="town-games/painter.js?v=14.0.0"></script>
+<script src="town-games/navigator.js?v=14.0.0"></script>
+<script src="town-games/florist.js?v=14.0.0"></script>
+<script src="town-games/library.js?v=14.0.0"></script>
+<script src="town-games/tailor.js?v=14.0.0"></script>
+<script src="town-interiors.js?v=14.0.0"></script>
+</template>
+<script src="town-dialogue.js?v=14.0.0"></script>
+<script src="lobby-hub.js?v=14.0.0"></script>
+<script src="character-indicator.js?v=14.0.0"></script>
+<template id="canvas-entry-scripts">
+<script src="runner-2d.js?v=14.0.0"></script>
+<script src="rise-zones.js?v=14.0.0"></script>
+<script src="rise-mechanisms.js?v=14.0.0"></script>
+<script src="rise-falling-rocks.js?v=14.0.0"></script>
+<script src="rise-course.js?v=14.0.0"></script>
+<script src="rise-rockets.js?v=14.0.0"></script>
+<script src="rise-backdrop.js?v=14.0.0"></script>
+<script src="rise-render.js?v=14.0.0"></script>
+<script src="rise-upgrades.js?v=14.0.0"></script>
+<script src="rise-perks.js?v=14.0.0"></script>
+<script src="rise-run.js?v=14.0.0"></script>
+<script src="rise-sound-events.js?v=14.0.0"></script>
+<script src="rise-upgrade-shelf.js?v=14.0.0"></script>
+<script src="rise-debug.js?v=14.0.0"></script>
+</template>
+    <script src="canvas-mode-ui.js?v=14.0.0"></script>
+<script src="surf-architecture.js?v=14.0.0"></script>
+<script src="cohesive-tree-canopy.js?v=14.0.0"></script>
+<script src="procedural-tree-study.js?v=14.0.0"></script>
+<script src="surf-biomes.js?v=14.0.0"></script>
+<script src="surf-stages.js?v=14.0.0"></script>
+<script src="surf-maps.js?v=14.0.0"></script>
+<script src="surf-shelters.js?v=14.0.0"></script>
+<script src="surf-course-polish.js?v=14.0.0"></script>
+<script src="surf-physics.js?v=14.0.0"></script>
+<script src="surf-effects.js?v=14.0.0"></script>
+<script src="surf-race.js?v=14.0.0"></script>
+<script src="surf-fx.js?v=14.0.0"></script>
+<script src="surf-vista.js?v=14.0.0"></script>
+<script src="surf-run.js?v=14.0.0"></script>
+<script src="obby-course.js?v=14.0.0"></script>
+<script src="party-race.js?v=14.0.0"></script>
+<script src="obby-art.js?v=14.0.0"></script>
+<script src="obby-interface.js?v=14.0.0"></script>
+<script src="party-environment.js?v=14.0.0"></script>
+<script src="troll-lagoon.js?v=14.0.0"></script>
+<script src="troll-workshop.js?v=14.0.0"></script>
+<script src="party-studio.js?v=14.0.0"></script>
+<script src="party-fx.js?v=14.0.0"></script>
+<script src="party-tracks.js?v=14.0.0"></script>
+<script src="party-games.js?v=14.0.0"></script>
+<script src="party-rivals.js?v=14.0.0"></script>
+<script src="party-progress.js?v=14.0.0"></script>
+<script src="party-rounds.js?v=14.0.0"></script>
+<script src="party-show.js?v=14.0.0"></script>
+<script src="party-tutorial.js?v=14.0.0"></script>
+<script src="obby-run.js?v=14.0.0"></script>
+<script src="party-run.js?v=14.0.0"></script>
+<script src="troll-obby.js?v=14.0.0"></script>
+<script src="world-kit.js?v=14.0.0"></script>
+<script src="world-props.js?v=14.0.0"></script>
+<script src="roadside-scenery.js?v=14.0.0"></script>
+<script src="world-atmosphere.js?v=14.0.0"></script>
 <script type="module" id="elemental-three-runtime-bootstrap">
-    import './vendor/three-r185-bridge.js?v=3.2.0';
+    import './vendor/three-r185-bridge.js?v=14.0.0';
     // Remake core (event bus, pools, resource scopes) -> window.ElementalCore,
     // available before game-runtime.js runs.
-    import './src/core/index.js?v=3.2.0';
+    import './src/core/index.js?v=14.0.0';
     // One-modal-at-a-time overlay manager (remake M3.3).
-    import './src/ui/overlay-manager.js?v=3.2.0';
+    import './src/ui/overlay-manager.js?v=14.0.0';
 
     const loadOrderedClassicScript = (src, id) => new Promise((resolve, reject) => {
         const script = document.createElement('script');
@@ -6291,9 +6372,9 @@
     });
 
     try {
-        await loadOrderedClassicScript('curved-path-system.js?v=3.2.0', 'elemental-curved-path-runtime');
+        await loadOrderedClassicScript('curved-path-system.js?v=14.0.0', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=3.2.0', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=14.0.0', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);
