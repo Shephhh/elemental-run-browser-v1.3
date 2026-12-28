@@ -1,7 +1,7 @@
 {
   "name": "ELEMENTAL RUN",
   "short_name": "ELEMENTAL RUN",
-  "description": "A fast first-person elemental endless runner.",
+  "description": "Play Elemental Run free online. Race friends in Party Run, escape rising lava, and explore a coastal town with mini-games. Try all seven modes in your browser.",
   "start_url": "./",
   "display": "fullscreen",
   "orientation": "any",
@@ -9,10 +9,10 @@
   "theme_color": "#071323",
   "icons": [
     {
-      "src": "assets/elemental-run-icon.png",
-      "sizes": "512x512",
+      "src": "elemental-cube.png",
+      "sizes": "1254x1254",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
