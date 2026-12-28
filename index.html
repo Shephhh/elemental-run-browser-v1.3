@@ -42,7 +42,7 @@
     <link rel="icon" href="assets/elemental-run-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="assets/elemental-run-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=14.0.0-839aabb8bd" as="script" fetchpriority="high">
+    <link rel="preload" href="game-runtime.js?v=14.0.0-0c2dc89f52" as="script" fetchpriority="high">
     <link rel="preload" href="vendor/fonts/fredoka-variable.woff2" as="font" type="font/woff2" crossorigin>
     <!-- Hands and run music are the only large assets needed immediately after PLAY. -->
     <meta property="og:type" content="website">
@@ -94,18 +94,18 @@
     </script>
     <script src="preparation-recovery.js?v=14.0.0-eb561f276b"></script>
     <script src="play-session.js?v=14.0.0-a942b526b0"></script>
-    <script src="poki-bridge.js?v=14.0.0-58143a2513"></script>
+    <script src="poki-bridge.js?v=14.0.0-9a124d6af2"></script>
     <script src="poki-platform.js?v=14.0.0-4168707f8d"></script>
 
 <script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=14.0.0-4e5153940d";s.async=false;document.head.appendChild(s);})();</script>
 <link rel="stylesheet" href="campaign-run.css?v=14.0.0-a45a008f7f">
-<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-0cbbe7f967">
+<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-f9ee8786c3">
 <link rel="stylesheet" href="lobby-hub.css?v=14.0.0-3f3e086760">
 <link rel="stylesheet" href="town-speech.css?v=14.0.0-7d17a2f749">
 <link rel="stylesheet" href="town-ui.css?v=14.0.0-ceef023773">
 <link rel="stylesheet" href="town-stickers.css?v=14.0.0-87351e0875">
 <link rel="stylesheet" href="canvas-mode-ui.css?v=14.0.0-3f9c926021">
-<link rel="stylesheet" href="rise-upgrade-shelf.css?v=14.0.0-424806a42c">
+<link rel="stylesheet" href="rise-upgrade-shelf.css?v=14.0.0-742e01bee9">
 <link rel="stylesheet" href="rise-perks.css?v=14.0.0-2d33c2ad53">
 <link rel="stylesheet" href="player-progress.css?v=14.0.0-b14b3fe6fc">
 <link rel="stylesheet" href="guide-hand.css?v=14.0.0-85dc9a5b6f">
@@ -6241,7 +6241,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="platform-adapter.js?v=14.0.0-fd007382e5"></script>
 <script src="game-config.js?v=14.0.0-68259eefea"></script>
 <script>(function(){var C=["en","it","es-ES","fr","de","ar","pt-BR","da","nl","zh-Hant","ko","pl","no","ro","th","uk","el","sv","zh-Hans","bg","id","fi","ja","es-419","hu","pt-PT","ru","tr","vi","cs"],LA=["AR","BO","CL","CO","CR","CU","DO","EC","SV","GT","HN","MX","NI","PA","PY","PE","PR","UY","VE"],c='en';function tag(t){t=String(t||'').trim().replace('_','-');if(!t)return null;var p=t.split('-'),b=p[0].toLowerCase(),r='';for(var i=1;i<p.length;i++)if(/^[A-Za-z]{2}$/.test(p[i])&&p[i].toLowerCase()!==b){r=p[i].toUpperCase();break;}if(b==='zh')return /hant/i.test(t)||r==='TW'||r==='HK'||r==='MO'?'zh-Hant':'zh-Hans';if(b==='es')return LA.indexOf(r)>=0?'es-419':'es-ES';if(b==='pt')return r==='PT'?'pt-PT':'pt-BR';if(b==='nb'||b==='nn')return 'no';for(var j=0;j<C.length;j++)if(C[j].toLowerCase()===b)return C[j];return null;}try{var s=JSON.parse(localStorage.getItem("elemental-run-steam-menu-state-v1")||'null');if(s){var x=s.language||'en';c=C.indexOf(x)>=0?x:(tag(x)||'en');}else{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var k=0;k<ls.length;k++){var d=tag(ls[k]);if(d){c=d;break;}}}}catch(e){}if(c!=='en'&&C.indexOf(c)>=0)document.write('<script src="assets/lang/'+c+'.js?v=14.0.0"><\/script>');})();</script>
-<script src="game-localization.js?v=14.0.0-dd8ede37e3"></script>
+<script src="game-localization.js?v=14.0.0-f251075a3c"></script>
 <script src="map-environments.js?v=14.0.0-00f8042bfd"></script>
 <script src="render-tuning.js?v=14.0.0-c66805e3bc"></script>
 <script src="graphics-engine.js?v=14.0.0-0075559861"></script>
@@ -6275,7 +6275,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="town-world.js?v=14.0.0-01d38e020e"></script>
 <script src="town-architecture.js?v=14.0.0-409f0a23da"></script>
 <script src="town-gardens.js?v=14.0.0-421a9b0369"></script>
-<script src="town-quarters.js?v=14.0.0-9ed81b58d5"></script>
+<script src="town-quarters.js?v=14.0.0-7311a2d0c6"></script>
 <script src="town-assets.js?v=14.0.0-823c60f703"></script>
 <script src="town-game-session.js?v=14.0.0-47523f849b"></script>
 <script src="town-games/core-art.js"></script>
@@ -6302,18 +6302,28 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/mp/shared/rng.js?v=14.0.0-31eafb0700"></script>
 <script src="src/mp/shared/profile.js?v=14.0.0-a0b9611f72"></script>
 <script src="src/mp/shared/party-rules.js?v=14.0.0-f891fb539d"></script>
-<script src="src/mp/config.js?v=14.0.0-0513d56e27"></script>
+<script src="src/mp/shared/social.js?v=14.0.0-ab1a53cd25"></script>
+<script>
+  if (window.ELEMENTAL_POKI_BUILD !== true && !/[?&]platform=poki(?:&|$)/.test(location.search)
+      && !/[?&](?:mp=off(?:&|$)|qa(?:=|&|$))/.test(location.search)) {
+    window.ELEMENTAL_MP_URL = 'wss://elemental-run-mp.onrender.com/mp';
+  }
+</script>
+<script src="src/mp/config.js?v=14.0.0-5d88fb72a6"></script>
 <script src="src/mp/transport.js?v=14.0.0-7bced24096"></script>
-<script src="src/mp/clock.js?v=14.0.0-bace4500cb"></script>
-<script src="src/mp/session.js?v=14.0.0-51f091da87"></script>
-<script src="src/mp/interpolation.js?v=14.0.0-9993acadcb"></script>
-<script src="src/mp/avatar-pool.js?v=14.0.0-238c4c3d78"></script>
+<script src="src/mp/clock.js?v=14.0.0-6c25a14726"></script>
+<script src="src/mp/session.js?v=14.0.0-c7525622bb"></script>
+<script src="src/mp/interpolation.js?v=14.0.0-27174e84ee"></script>
+<script src="src/mp/speech-bubble.js?v=14.0.0-e47d2465bc"></script>
+<script src="src/mp/avatar-pool.js?v=14.0.0-0aec41b9bd"></script>
 <script src="src/mp/emotes.js?v=14.0.0-183c0e5f78"></script>
-<script src="src/mp/town-adapter.js?v=14.0.0-669284f2d7"></script>
-<script src="src/mp/party-adapter.js?v=14.0.0-69e544ace0"></script>
-<script src="src/mp/ui.js?v=14.0.0-aa8be4cc83"></script>
-<script src="src/mp/index.js?v=14.0.0-5ea8852a02"></script>
-<script src="lobby-hub.js?v=14.0.0-089db2a88c"></script>
+<script src="src/mp/town-adapter.js?v=14.0.0-8edd517b37"></script>
+<script src="src/mp/party-adapter.js?v=14.0.0-e32d82ea40"></script>
+<script src="src/mp/chat-ui.js?v=14.0.0-817fbbc632"></script>
+<script src="src/mp/rally-ui.js?v=14.0.0-94df95affe"></script>
+<script src="src/mp/ui.js?v=14.0.0-e4911d0dfe"></script>
+<script src="src/mp/index.js?v=14.0.0-1fd31a90ea"></script>
+<script src="lobby-hub.js?v=14.0.0-1fa0738821"></script>
 <script src="character-indicator.js?v=14.0.0-3f0685ce06"></script>
 <template id="canvas-entry-scripts">
 <script src="runner-2d.js?v=14.0.0-534ca0a95f"></script>
@@ -6331,7 +6341,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="rise-upgrade-shelf.js?v=14.0.0-7790365758"></script>
 <script src="rise-debug.js?v=14.0.0-2ee159d1ee"></script>
 </template>
-    <script src="canvas-mode-ui.js?v=14.0.0-3272409ceb"></script>
+    <script src="canvas-mode-ui.js?v=14.0.0-b6837581dc"></script>
 <script src="surf-architecture.js?v=14.0.0-ca4a105695"></script>
 <script src="cohesive-tree-canopy.js?v=14.0.0-43ac388a8b"></script>
 <script src="procedural-tree-study.js?v=14.0.0-85839c8b09"></script>
@@ -6370,12 +6380,12 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="roadside-scenery.js?v=14.0.0-0b1d9b0745"></script>
 <script src="world-atmosphere.js?v=14.0.0-1bcc3507b2"></script>
 <script type="module" id="elemental-three-runtime-bootstrap">
-    import './vendor/three-r185-bridge.js?v=14.0.0-5687c3a6bc';
+    import './vendor/three-r185-bridge.js?v=14.0.0';
     // Remake core (event bus, pools, resource scopes) -> window.ElementalCore,
     // available before game-runtime.js runs.
-    import './src/core/index.js?v=14.0.0-b5c679ae9f';
+    import './src/core/index.js?v=14.0.0';
     // One-modal-at-a-time overlay manager (remake M3.3).
-    import './src/ui/overlay-manager.js?v=14.0.0-7259722803';
+    import './src/ui/overlay-manager.js?v=14.0.0';
 
     const loadOrderedClassicScript = (src, id) => new Promise((resolve, reject) => {
         const script = document.createElement('script');
@@ -6390,7 +6400,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     try {
         await loadOrderedClassicScript('curved-path-system.js?v=14.0.0-be0f5c541b', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-839aabb8bd', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-0c2dc89f52', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);

@@ -1,0 +1,1 @@
+globalThis.ElementalMPSocial=Object.freeze({PRESETS:Object.freeze(["mp_quick_hello","mp_quick_party","mp_quick_follow","mp_quick_nice","mp_quick_wait","mp_quick_gg","mp_quick_go","mp_quick_laugh"]),MAX_CHAT_LENGTH:120,WINDOW_MS:8e3,MAX_MESSAGES:5,MIN_GAP_MS:350,TEXT_REPEAT_MS:5e3,PRESET_REPEAT_MS:2e3,ACTIVITY:Object.freeze({AWAY:0,TOWN:1,CONCOURSE:2,HOME_BASE:3})});
