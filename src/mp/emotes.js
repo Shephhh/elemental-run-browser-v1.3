@@ -1,0 +1,1 @@
+globalThis.MPEmotes=class{constructor(){this.kind=new Uint8Array(33),this.start=new Float64Array(33),this.end=new Float64Array(33)}play(t){this.kind[t.id]=t.kind,this.start[t.id]=t.time,this.end[t.id]=t.time+t.duration}pose(t,e,s){const i=s<this.end[t]?this.kind[t]:0;return i&&ElementalCubeAvatar.emotePose(e,i,(s-this.start[t])*.001),i}};

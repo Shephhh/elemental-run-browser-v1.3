@@ -42,7 +42,7 @@
     <link rel="icon" href="assets/elemental-run-icon.png" type="image/png">
     <link rel="apple-touch-icon" href="assets/elemental-run-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=14.0.0" as="script" fetchpriority="high">
+    <link rel="preload" href="game-runtime.js?v=14.0.0-839aabb8bd" as="script" fetchpriority="high">
     <link rel="preload" href="vendor/fonts/fredoka-variable.woff2" as="font" type="font/woff2" crossorigin>
     <!-- Hands and run music are the only large assets needed immediately after PLAY. -->
     <meta property="og:type" content="website">
@@ -73,14 +73,14 @@
             "operatingSystem": "Web Browser"
         }
     </script>
-    <link rel="stylesheet" href="browser-platform.css?v=14.0.0">
-    <link rel="stylesheet" href="boot-mode-gallery.css?v=14.0.0">
-    <link rel="stylesheet" href="boot-poster-layers.css?v=14.0.0">
-    <script src="boot-poster-layers.js?v=14.0.0" defer></script>
-    <script src="boot-mode-gallery.js?v=14.0.0" defer></script>
-    <link rel="stylesheet" href="loading-minigame.css?v=14.0.0">
-<script src="intro-video.js?v=14.0.0"></script>
-<script src="poki-config.js?v=14.0.0"></script>
+    <link rel="stylesheet" href="browser-platform.css?v=14.0.0-ab0fa9d531">
+    <link rel="stylesheet" href="boot-mode-gallery.css?v=14.0.0-5cf412cd0c">
+    <link rel="stylesheet" href="boot-poster-layers.css?v=14.0.0-c55b03dcdd">
+    <script src="boot-poster-layers.js?v=14.0.0-b44842329b" defer></script>
+    <script src="boot-mode-gallery.js?v=14.0.0-43735bd6f2" defer></script>
+    <link rel="stylesheet" href="loading-minigame.css?v=14.0.0-f9b922d1d0">
+<script src="intro-video.js?v=14.0.0-5595702399"></script>
+<script src="poki-config.js?v=14.0.0-10712db43f"></script>
     <script>
       // The shared website/Poki package must stay fully offline-capable on the
       // public site. Only inject Poki's SDK when poki-config detected its host.
@@ -92,27 +92,28 @@
         document.head.appendChild(pokiScript);
       }
     </script>
-    <script src="preparation-recovery.js?v=14.0.0"></script>
-    <script src="play-session.js?v=14.0.0"></script>
-    <script src="poki-bridge.js?v=14.0.0"></script>
-    <script src="poki-platform.js?v=14.0.0"></script>
+    <script src="preparation-recovery.js?v=14.0.0-eb561f276b"></script>
+    <script src="play-session.js?v=14.0.0-a942b526b0"></script>
+    <script src="poki-bridge.js?v=14.0.0-58143a2513"></script>
+    <script src="poki-platform.js?v=14.0.0-4168707f8d"></script>
 
-<script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=14.0.0";s.async=false;document.head.appendChild(s);})();</script>
-<link rel="stylesheet" href="campaign-run.css?v=14.0.0">
-<link rel="stylesheet" href="lobby-hub.css?v=14.0.0">
-<link rel="stylesheet" href="town-speech.css?v=14.0.0">
-<link rel="stylesheet" href="town-ui.css?v=14.0.0">
-<link rel="stylesheet" href="town-stickers.css?v=14.0.0">
-<link rel="stylesheet" href="canvas-mode-ui.css?v=14.0.0">
-<link rel="stylesheet" href="rise-upgrade-shelf.css?v=14.0.0">
-<link rel="stylesheet" href="rise-perks.css?v=14.0.0">
-<link rel="stylesheet" href="player-progress.css?v=14.0.0">
-<link rel="stylesheet" href="guide-hand.css?v=14.0.0">
-<link rel="stylesheet" href="rise-run.css?v=14.0.0">
-<link rel="stylesheet" href="runner-2d.css?v=14.0.0">
-<link rel="stylesheet" href="obby-run.css?v=14.0.0">
-<link rel="stylesheet" href="party-show.css?v=14.0.0">
-<link rel="stylesheet" href="surf-run.css?v=14.0.0">
+<script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=14.0.0-4e5153940d";s.async=false;document.head.appendChild(s);})();</script>
+<link rel="stylesheet" href="campaign-run.css?v=14.0.0-a45a008f7f">
+<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-0cbbe7f967">
+<link rel="stylesheet" href="lobby-hub.css?v=14.0.0-3f3e086760">
+<link rel="stylesheet" href="town-speech.css?v=14.0.0-7d17a2f749">
+<link rel="stylesheet" href="town-ui.css?v=14.0.0-ceef023773">
+<link rel="stylesheet" href="town-stickers.css?v=14.0.0-87351e0875">
+<link rel="stylesheet" href="canvas-mode-ui.css?v=14.0.0-3f9c926021">
+<link rel="stylesheet" href="rise-upgrade-shelf.css?v=14.0.0-424806a42c">
+<link rel="stylesheet" href="rise-perks.css?v=14.0.0-2d33c2ad53">
+<link rel="stylesheet" href="player-progress.css?v=14.0.0-b14b3fe6fc">
+<link rel="stylesheet" href="guide-hand.css?v=14.0.0-85dc9a5b6f">
+<link rel="stylesheet" href="rise-run.css?v=14.0.0-4f2e5d2b64">
+<link rel="stylesheet" href="runner-2d.css?v=14.0.0-27fa70105e">
+<link rel="stylesheet" href="obby-run.css?v=14.0.0-85c1bc1f5f">
+<link rel="stylesheet" href="party-show.css?v=14.0.0-1f57122b13">
+<link rel="stylesheet" href="surf-run.css?v=14.0.0-12dcb044c1">
     <!-- Three.js r185.1 uses its official ESM build/addons. The module bridge at
          the end of body restores the existing global THREE/IIFE contract without
          introducing a bundler or allowing runtime execution before Three is ready. -->
@@ -5267,8 +5268,8 @@
             .wallet-fx-coin { display: none; }
         }
     </style>
-<link rel="stylesheet" href="hud-kit.css?v=14.0.0">
-<link rel="stylesheet" href="mobile-play.css?v=14.0.0-mobile1">
+<link rel="stylesheet" href="hud-kit.css?v=14.0.0-1901b49ae8">
+<link rel="stylesheet" href="mobile-play.css?v=14.0.0-a959b804a0">
 <style>
 #fps-counter-pill:not([hidden]){
  position:fixed;top:max(12px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));
@@ -6237,129 +6238,144 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 
 <!-- 3.2.0 Web Fit: the game scripts load after the loading card is on screen (they used to sit in <head> and kept the page blank
      for 4-12 s on slow connections). Same order, still synchronous, still before the runtime bootstrap module. -->
-<script src="platform-adapter.js?v=14.0.0"></script>
-<script src="game-config.js?v=14.0.0"></script>
+<script src="platform-adapter.js?v=14.0.0-fd007382e5"></script>
+<script src="game-config.js?v=14.0.0-68259eefea"></script>
 <script>(function(){var C=["en","it","es-ES","fr","de","ar","pt-BR","da","nl","zh-Hant","ko","pl","no","ro","th","uk","el","sv","zh-Hans","bg","id","fi","ja","es-419","hu","pt-PT","ru","tr","vi","cs"],LA=["AR","BO","CL","CO","CR","CU","DO","EC","SV","GT","HN","MX","NI","PA","PY","PE","PR","UY","VE"],c='en';function tag(t){t=String(t||'').trim().replace('_','-');if(!t)return null;var p=t.split('-'),b=p[0].toLowerCase(),r='';for(var i=1;i<p.length;i++)if(/^[A-Za-z]{2}$/.test(p[i])&&p[i].toLowerCase()!==b){r=p[i].toUpperCase();break;}if(b==='zh')return /hant/i.test(t)||r==='TW'||r==='HK'||r==='MO'?'zh-Hant':'zh-Hans';if(b==='es')return LA.indexOf(r)>=0?'es-419':'es-ES';if(b==='pt')return r==='PT'?'pt-PT':'pt-BR';if(b==='nb'||b==='nn')return 'no';for(var j=0;j<C.length;j++)if(C[j].toLowerCase()===b)return C[j];return null;}try{var s=JSON.parse(localStorage.getItem("elemental-run-steam-menu-state-v1")||'null');if(s){var x=s.language||'en';c=C.indexOf(x)>=0?x:(tag(x)||'en');}else{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var k=0;k<ls.length;k++){var d=tag(ls[k]);if(d){c=d;break;}}}}catch(e){}if(c!=='en'&&C.indexOf(c)>=0)document.write('<script src="assets/lang/'+c+'.js?v=14.0.0"><\/script>');})();</script>
-<script src="game-localization.js?v=14.0.0"></script>
-<script src="map-environments.js?v=14.0.0"></script>
-<script src="render-tuning.js?v=14.0.0"></script>
-<script src="graphics-engine.js?v=14.0.0"></script>
-<script src="mobile-input.js?v=14.0.0"></script>
-<script src="audio-system.js?v=14.0.0"></script>
-<script src="level-system.js?v=14.0.0"></script>
-<script src="campaign-run.js?v=14.0.0"></script>
-<script src="level-ghost-system.js?v=14.0.0"></script>
-<script src="fortune-wheel.js?v=14.0.0"></script>
-<script src="tutorial-director.js?v=14.0.0"></script>
-<script src="loading-minigame.js?v=14.0.0"></script>
-<script src="lobby-onboarding.js?v=14.0.0"></script>
-<script src="lobby-rewards.js?v=14.0.0"></script>
-<script src="cube-avatar.js?v=14.0.0"></script>
-<script src="avatar-style.js?v=14.0.0"></script>
-<script src="guide-hand.js?v=14.0.0"></script>
-<script src="first-route.js?v=14.0.0"></script>
-<script src="player-skill.js?v=14.0.0"></script>
-<script src="journey.js?v=14.0.0"></script>
-<script src="glasses-gift.js?v=14.0.0"></script>
-<script src="dont-leave.js?v=14.0.0"></script>
-<script src="player-progress.js?v=14.0.0"></script>
-<script src="concourse-art.js?v=14.0.0"></script>
-<script src="mode-concourse.js?v=14.0.0"></script>
-<script src="town-layout.js?v=14.0.0"></script>
-<script src="town-art.js?v=14.0.0"></script>
-<script src="town-symbols.js?v=14.0.0"></script>
+<script src="game-localization.js?v=14.0.0-dd8ede37e3"></script>
+<script src="map-environments.js?v=14.0.0-00f8042bfd"></script>
+<script src="render-tuning.js?v=14.0.0-c66805e3bc"></script>
+<script src="graphics-engine.js?v=14.0.0-0075559861"></script>
+<script src="mobile-input.js?v=14.0.0-594171da9f"></script>
+<script src="audio-system.js?v=14.0.0-a0d223827e"></script>
+<script src="level-system.js?v=14.0.0-487121e8de"></script>
+<script src="campaign-run.js?v=14.0.0-ea3a2f58d8"></script>
+<script src="level-ghost-system.js?v=14.0.0-e7df07b6f1"></script>
+<script src="fortune-wheel.js?v=14.0.0-0103353bf2"></script>
+<script src="tutorial-director.js?v=14.0.0-a5ad67dd55"></script>
+<script src="loading-minigame.js?v=14.0.0-93770e9430"></script>
+<script src="lobby-onboarding.js?v=14.0.0-617f2d8850"></script>
+<script src="lobby-rewards.js?v=14.0.0-d1114c2bb3"></script>
+<script src="cube-avatar.js?v=14.0.0-28ffafb9ab"></script>
+<script src="avatar-style.js?v=14.0.0-706e9b745d"></script>
+<script src="guide-hand.js?v=14.0.0-386f6e2a6c"></script>
+<script src="first-route.js?v=14.0.0-c718fcfc71"></script>
+<script src="player-skill.js?v=14.0.0-c9b72bc93d"></script>
+<script src="journey.js?v=14.0.0-0226091767"></script>
+<script src="glasses-gift.js?v=14.0.0-6d1fda373f"></script>
+<script src="dont-leave.js?v=14.0.0-24542a860b"></script>
+<script src="player-progress.js?v=14.0.0-825949fb48"></script>
+<script src="concourse-art.js?v=14.0.0-71d439104a"></script>
+<script src="mode-concourse.js?v=14.0.0-0c53d75d15"></script>
+<script src="town-layout.js?v=14.0.0-27d015d086"></script>
+<script src="town-art.js?v=14.0.0-47b6d3f29e"></script>
+<script src="town-symbols.js?v=14.0.0-c3b233dea9"></script>
 <template id="town-entry-scripts">
-<script src="town-halls.js?v=14.0.0"></script>
-    <script src="town-landmarks.js?v=14.0.0"></script>
-<script src="town-world.js?v=14.0.0"></script>
-<script src="town-architecture.js?v=14.0.0"></script>
-<script src="town-gardens.js?v=14.0.0"></script>
-<script src="town-quarters.js?v=14.0.0-mobile1"></script>
-<script src="town-assets.js?v=14.0.0"></script>
-<script src="town-game-session.js?v=14.0.0"></script>
+<script src="town-halls.js?v=14.0.0-5242942065"></script>
+    <script src="town-landmarks.js?v=14.0.0-b53fc8ca19"></script>
+<script src="town-world.js?v=14.0.0-01d38e020e"></script>
+<script src="town-architecture.js?v=14.0.0-409f0a23da"></script>
+<script src="town-gardens.js?v=14.0.0-421a9b0369"></script>
+<script src="town-quarters.js?v=14.0.0-9ed81b58d5"></script>
+<script src="town-assets.js?v=14.0.0-823c60f703"></script>
+<script src="town-game-session.js?v=14.0.0-47523f849b"></script>
 <script src="town-games/core-art.js"></script>
-<script src="town-games/core-canvas.js?v=14.0.0"></script>
-<script src="town-games/core-tutorial.js?v=14.0.0"></script>
-<script src="town-games/core-audio.js?v=14.0.0"></script>
-<script src="town-minigames.js?v=14.0.0"></script>
-<script src="town-games/tea.js?v=14.0.0"></script>
-<script src="town-games/music.js?v=14.0.0"></script>
-<script src="town-games/workshop.js?v=14.0.0"></script>
-<script src="town-games/bakery.js?v=14.0.0"></script>
-<script src="town-games/post.js?v=14.0.0"></script>
-<script src="town-games/inn.js?v=14.0.0"></script>
-<script src="town-games/greenhouse.js?v=14.0.0"></script>
-<script src="town-games/painter.js?v=14.0.0"></script>
-<script src="town-games/navigator.js?v=14.0.0"></script>
-<script src="town-games/florist.js?v=14.0.0"></script>
-<script src="town-games/library.js?v=14.0.0"></script>
-<script src="town-games/tailor.js?v=14.0.0"></script>
-<script src="town-interiors.js?v=14.0.0"></script>
+<script src="town-games/core-canvas.js?v=14.0.0-9ec4c1d2fb"></script>
+<script src="town-games/core-tutorial.js?v=14.0.0-d29f200d03"></script>
+<script src="town-games/core-audio.js?v=14.0.0-288d5c75f9"></script>
+<script src="town-minigames.js?v=14.0.0-ae642711de"></script>
+<script src="town-games/tea.js?v=14.0.0-6d24bffc27"></script>
+<script src="town-games/music.js?v=14.0.0-4a722128a4"></script>
+<script src="town-games/workshop.js?v=14.0.0-1fe8a3e3f5"></script>
+<script src="town-games/bakery.js?v=14.0.0-58efd313e1"></script>
+<script src="town-games/post.js?v=14.0.0-7191c36fe6"></script>
+<script src="town-games/inn.js?v=14.0.0-6d2a49be04"></script>
+<script src="town-games/greenhouse.js?v=14.0.0-5717ada163"></script>
+<script src="town-games/painter.js?v=14.0.0-329cf57219"></script>
+<script src="town-games/navigator.js?v=14.0.0-beba68ec3b"></script>
+<script src="town-games/florist.js?v=14.0.0-39ad6e3b6e"></script>
+<script src="town-games/library.js?v=14.0.0-56536a02d6"></script>
+<script src="town-games/tailor.js?v=14.0.0-0873f4aa38"></script>
+<script src="town-interiors.js?v=14.0.0-70a1af382c"></script>
 </template>
-<script src="town-dialogue.js?v=14.0.0"></script>
-<script src="lobby-hub.js?v=14.0.0-mobile1"></script>
-<script src="character-indicator.js?v=14.0.0"></script>
+<script src="town-dialogue.js?v=14.0.0-72e6a46181"></script>
+<script src="src/mp/shared/protocol.js?v=14.0.0-9db5d65a2a"></script>
+<script src="src/mp/shared/rng.js?v=14.0.0-31eafb0700"></script>
+<script src="src/mp/shared/profile.js?v=14.0.0-a0b9611f72"></script>
+<script src="src/mp/shared/party-rules.js?v=14.0.0-f891fb539d"></script>
+<script src="src/mp/config.js?v=14.0.0-0513d56e27"></script>
+<script src="src/mp/transport.js?v=14.0.0-7bced24096"></script>
+<script src="src/mp/clock.js?v=14.0.0-bace4500cb"></script>
+<script src="src/mp/session.js?v=14.0.0-51f091da87"></script>
+<script src="src/mp/interpolation.js?v=14.0.0-9993acadcb"></script>
+<script src="src/mp/avatar-pool.js?v=14.0.0-238c4c3d78"></script>
+<script src="src/mp/emotes.js?v=14.0.0-183c0e5f78"></script>
+<script src="src/mp/town-adapter.js?v=14.0.0-669284f2d7"></script>
+<script src="src/mp/party-adapter.js?v=14.0.0-69e544ace0"></script>
+<script src="src/mp/ui.js?v=14.0.0-aa8be4cc83"></script>
+<script src="src/mp/index.js?v=14.0.0-5ea8852a02"></script>
+<script src="lobby-hub.js?v=14.0.0-089db2a88c"></script>
+<script src="character-indicator.js?v=14.0.0-3f0685ce06"></script>
 <template id="canvas-entry-scripts">
-<script src="runner-2d.js?v=14.0.0"></script>
-<script src="rise-zones.js?v=14.0.0"></script>
-<script src="rise-mechanisms.js?v=14.0.0"></script>
-<script src="rise-falling-rocks.js?v=14.0.0"></script>
-<script src="rise-course.js?v=14.0.0"></script>
-<script src="rise-rockets.js?v=14.0.0"></script>
-<script src="rise-backdrop.js?v=14.0.0"></script>
-<script src="rise-render.js?v=14.0.0"></script>
-<script src="rise-upgrades.js?v=14.0.0"></script>
-<script src="rise-perks.js?v=14.0.0"></script>
-<script src="rise-run.js?v=14.0.0"></script>
-<script src="rise-sound-events.js?v=14.0.0"></script>
-<script src="rise-upgrade-shelf.js?v=14.0.0"></script>
-<script src="rise-debug.js?v=14.0.0"></script>
+<script src="runner-2d.js?v=14.0.0-534ca0a95f"></script>
+<script src="rise-zones.js?v=14.0.0-5cbceb3d86"></script>
+<script src="rise-mechanisms.js?v=14.0.0-7c0f9f9333"></script>
+<script src="rise-falling-rocks.js?v=14.0.0-014a2d3a50"></script>
+<script src="rise-course.js?v=14.0.0-8c382c66d3"></script>
+<script src="rise-rockets.js?v=14.0.0-84fc5bbb91"></script>
+<script src="rise-backdrop.js?v=14.0.0-1b1b30ad79"></script>
+<script src="rise-render.js?v=14.0.0-8c714dd19c"></script>
+<script src="rise-upgrades.js?v=14.0.0-e56d79084c"></script>
+<script src="rise-perks.js?v=14.0.0-56b0b4a982"></script>
+<script src="rise-run.js?v=14.0.0-8279f84c77"></script>
+<script src="rise-sound-events.js?v=14.0.0-96e9de95d1"></script>
+<script src="rise-upgrade-shelf.js?v=14.0.0-7790365758"></script>
+<script src="rise-debug.js?v=14.0.0-2ee159d1ee"></script>
 </template>
-    <script src="canvas-mode-ui.js?v=14.0.0"></script>
-<script src="surf-architecture.js?v=14.0.0"></script>
-<script src="cohesive-tree-canopy.js?v=14.0.0"></script>
-<script src="procedural-tree-study.js?v=14.0.0"></script>
-<script src="surf-biomes.js?v=14.0.0"></script>
-<script src="surf-stages.js?v=14.0.0"></script>
-<script src="surf-maps.js?v=14.0.0"></script>
-<script src="surf-shelters.js?v=14.0.0"></script>
-<script src="surf-course-polish.js?v=14.0.0"></script>
-<script src="surf-physics.js?v=14.0.0"></script>
-<script src="surf-effects.js?v=14.0.0"></script>
-<script src="surf-race.js?v=14.0.0"></script>
-<script src="surf-fx.js?v=14.0.0"></script>
-<script src="surf-vista.js?v=14.0.0"></script>
-<script src="surf-run.js?v=14.0.0"></script>
-<script src="obby-course.js?v=14.0.0"></script>
-<script src="party-race.js?v=14.0.0"></script>
-<script src="obby-art.js?v=14.0.0"></script>
-<script src="obby-interface.js?v=14.0.0"></script>
-<script src="party-environment.js?v=14.0.0"></script>
-<script src="troll-lagoon.js?v=14.0.0"></script>
-<script src="troll-workshop.js?v=14.0.0"></script>
-<script src="party-studio.js?v=14.0.0"></script>
-<script src="party-fx.js?v=14.0.0"></script>
-<script src="party-tracks.js?v=14.0.0"></script>
-<script src="party-games.js?v=14.0.0"></script>
-<script src="party-rivals.js?v=14.0.0"></script>
-<script src="party-progress.js?v=14.0.0"></script>
-<script src="party-rounds.js?v=14.0.0"></script>
-<script src="party-show.js?v=14.0.0"></script>
-<script src="party-tutorial.js?v=14.0.0"></script>
-<script src="obby-run.js?v=14.0.0-mobile1"></script>
-<script src="party-run.js?v=14.0.0"></script>
-<script src="troll-obby.js?v=14.0.0-mobile1"></script>
-<script src="world-kit.js?v=14.0.0"></script>
-<script src="world-props.js?v=14.0.0"></script>
-<script src="roadside-scenery.js?v=14.0.0"></script>
-<script src="world-atmosphere.js?v=14.0.0"></script>
+    <script src="canvas-mode-ui.js?v=14.0.0-3272409ceb"></script>
+<script src="surf-architecture.js?v=14.0.0-ca4a105695"></script>
+<script src="cohesive-tree-canopy.js?v=14.0.0-43ac388a8b"></script>
+<script src="procedural-tree-study.js?v=14.0.0-85839c8b09"></script>
+<script src="surf-biomes.js?v=14.0.0-c0c35c7c06"></script>
+<script src="surf-stages.js?v=14.0.0-87b67deb2f"></script>
+<script src="surf-maps.js?v=14.0.0-64cb44945e"></script>
+<script src="surf-shelters.js?v=14.0.0-05e8a863f3"></script>
+<script src="surf-course-polish.js?v=14.0.0-b88944032f"></script>
+<script src="surf-physics.js?v=14.0.0-d552aee416"></script>
+<script src="surf-effects.js?v=14.0.0-a6379e65a4"></script>
+<script src="surf-race.js?v=14.0.0-c74b0d61d6"></script>
+<script src="surf-fx.js?v=14.0.0-4d0a0c8337"></script>
+<script src="surf-vista.js?v=14.0.0-2f15f3d134"></script>
+<script src="surf-run.js?v=14.0.0-43d1a8ad33"></script>
+<script src="obby-course.js?v=14.0.0-250b535eef"></script>
+<script src="party-race.js?v=14.0.0-9e6c75afc6"></script>
+<script src="obby-art.js?v=14.0.0-276ed42247"></script>
+<script src="obby-interface.js?v=14.0.0-34bd8ed4b3"></script>
+<script src="party-environment.js?v=14.0.0-8fe96ae489"></script>
+<script src="troll-lagoon.js?v=14.0.0-7c6b830e1a"></script>
+<script src="troll-workshop.js?v=14.0.0-a3391b04ac"></script>
+<script src="party-studio.js?v=14.0.0-8795426f13"></script>
+<script src="party-fx.js?v=14.0.0-1764a9d256"></script>
+<script src="party-tracks.js?v=14.0.0-c01d2e04d8"></script>
+<script src="party-games.js?v=14.0.0-97c0142bca"></script>
+<script src="party-rivals.js?v=14.0.0-60e973a3f8"></script>
+<script src="party-progress.js?v=14.0.0-39b9451187"></script>
+<script src="party-rounds.js?v=14.0.0-cdf446ed34"></script>
+<script src="party-show.js?v=14.0.0-23d8aa60fa"></script>
+<script src="party-tutorial.js?v=14.0.0-0865b1da26"></script>
+<script src="obby-run.js?v=14.0.0-b730e1f2f5"></script>
+<script src="party-run.js?v=14.0.0-954802261d"></script>
+<script src="troll-obby.js?v=14.0.0-e259ff847a"></script>
+<script src="world-kit.js?v=14.0.0-d30fe77c0d"></script>
+<script src="world-props.js?v=14.0.0-ee754f9969"></script>
+<script src="roadside-scenery.js?v=14.0.0-0b1d9b0745"></script>
+<script src="world-atmosphere.js?v=14.0.0-1bcc3507b2"></script>
 <script type="module" id="elemental-three-runtime-bootstrap">
-    import './vendor/three-r185-bridge.js?v=14.0.0';
+    import './vendor/three-r185-bridge.js?v=14.0.0-5687c3a6bc';
     // Remake core (event bus, pools, resource scopes) -> window.ElementalCore,
     // available before game-runtime.js runs.
-    import './src/core/index.js?v=14.0.0';
+    import './src/core/index.js?v=14.0.0-b5c679ae9f';
     // One-modal-at-a-time overlay manager (remake M3.3).
-    import './src/ui/overlay-manager.js?v=14.0.0';
+    import './src/ui/overlay-manager.js?v=14.0.0-7259722803';
 
     const loadOrderedClassicScript = (src, id) => new Promise((resolve, reject) => {
         const script = document.createElement('script');
@@ -6372,9 +6388,9 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     });
 
     try {
-        await loadOrderedClassicScript('curved-path-system.js?v=14.0.0', 'elemental-curved-path-runtime');
+        await loadOrderedClassicScript('curved-path-system.js?v=14.0.0-be0f5c541b', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=14.0.0', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-839aabb8bd', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);

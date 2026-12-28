@@ -1,0 +1,1 @@
+(()=>{function s(n,t){let e=n>>>0;for(const i of String(t))e=Math.imul(e^i.codePointAt(0),16777619);return e>>>0}class r{constructor(t){this.state=t>>>0||1}next(){let t=this.state;return t^=t<<13,t^=t>>>17,t^=t<<5,(this.state=t>>>0)/4294967296}}globalThis.ElementalMPRng=Object.freeze({MPRng:r,deriveSeed:s})})();

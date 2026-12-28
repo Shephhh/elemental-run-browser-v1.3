@@ -1,0 +1,1 @@
+globalThis.MPClock=class{constructor(){this.offset=Date.now()-performance.now(),this.best=1/0,this.last=0}sync(n,s,i=performance.now()){const t=i-n;if(t<0||!Number.isFinite(s))return;const o=this.best===1/0?1:t<=this.best+5?.35:.04;this.best=Math.min(this.best,t),this.offset+=(s+t*.5-i-this.offset)*o}now(){return this.last=Math.max(this.last,performance.now()+this.offset)}};
