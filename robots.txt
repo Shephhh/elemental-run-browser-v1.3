@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elementalrun.com/elemental-run-browser-v1.3/sitemap.xml
+Sitemap: https://elementalrun.com/sitemap.xml
