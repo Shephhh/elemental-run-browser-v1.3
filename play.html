@@ -81,7 +81,7 @@
 
 <script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=14.0.0-4e5153940d";s.async=false;document.head.appendChild(s);})();</script>
 <link rel="stylesheet" href="campaign-run.css?v=14.0.0-a45a008f7f">
-<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-0744849b4b">
+<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-f8d9aea1cb">
 <link rel="stylesheet" href="lobby-hub.css?v=14.0.0-3f3e086760">
 <link rel="stylesheet" href="town-speech.css?v=14.0.0-7d17a2f749">
 <link rel="stylesheet" href="town-ui.css?v=14.0.0-ceef023773">
@@ -6223,7 +6223,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="platform-adapter.js?v=14.0.0-fd007382e5"></script>
 <script src="game-config.js?v=14.0.0-68259eefea"></script>
 <script>(function(){var C=["en","it","es-ES","fr","de","ar","pt-BR","da","nl","zh-Hant","ko","pl","no","ro","th","uk","el","sv","zh-Hans","bg","id","fi","ja","es-419","hu","pt-PT","ru","tr","vi","cs"],LA=["AR","BO","CL","CO","CR","CU","DO","EC","SV","GT","HN","MX","NI","PA","PY","PE","PR","UY","VE"],c='en';function tag(t){t=String(t||'').trim().replace('_','-');if(!t)return null;var p=t.split('-'),b=p[0].toLowerCase(),r='';for(var i=1;i<p.length;i++)if(/^[A-Za-z]{2}$/.test(p[i])&&p[i].toLowerCase()!==b){r=p[i].toUpperCase();break;}if(b==='zh')return /hant/i.test(t)||r==='TW'||r==='HK'||r==='MO'?'zh-Hant':'zh-Hans';if(b==='es')return LA.indexOf(r)>=0?'es-419':'es-ES';if(b==='pt')return r==='PT'?'pt-PT':'pt-BR';if(b==='nb'||b==='nn')return 'no';for(var j=0;j<C.length;j++)if(C[j].toLowerCase()===b)return C[j];return null;}try{var s=JSON.parse(localStorage.getItem("elemental-run-steam-menu-state-v1")||'null');if(s){var x=s.language||'en';c=C.indexOf(x)>=0?x:(tag(x)||'en');}else{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var k=0;k<ls.length;k++){var d=tag(ls[k]);if(d){c=d;break;}}}}catch(e){}if(c!=='en'&&C.indexOf(c)>=0)document.write('<script src="assets/lang/'+c+'.js?v=14.0.0"><\/script>');})();</script>
-<script src="game-localization.js?v=14.0.0-81485648b6"></script>
+<script src="game-localization.js?v=14.0.0-fd0ae1aaf7"></script>
 <script src="map-environments.js?v=14.0.0-00f8042bfd"></script>
 <script src="render-tuning.js?v=14.0.0-c66805e3bc"></script>
 <script src="graphics-engine.js?v=14.0.0-0075559861"></script>
@@ -6282,10 +6282,11 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="town-dialogue.js?v=14.0.0-72e6a46181"></script>
 <script src="src/mp/shared/protocol.js?v=14.0.0-9db5d65a2a"></script>
 <script src="src/mp/shared/rng.js?v=14.0.0-31eafb0700"></script>
-<script src="src/mp/shared/profile.js?v=14.0.0-a0b9611f72"></script>
+<script src="src/mp/shared/profile.js?v=14.0.0-cedaa6f4cc"></script>
 <script src="src/mp/shared/party-rules.js?v=14.0.0-f891fb539d"></script>
 <script src="src/mp/shared/social.js?v=14.0.0-ab1a53cd25"></script>
-<script src="src/mp/shared/social-rules.js?v=14.0.0-dcc02e8a0c"></script>
+<script src="src/mp/shared/social-rules.js?v=14.0.0-67aa9c8599"></script>
+<script src="src/mp/shared/friends-rules.js?v=14.0.0-bcc798c2bb"></script>
 <script src="src/mp/shared/plaza-layout.js?v=14.0.0-05e13fd543"></script>
 <script src="src/mp/shared/plaza-rules.js?v=14.0.0-5977981738"></script>
 <script>
@@ -6299,24 +6300,28 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/mp/clock.js?v=14.0.0-6c25a14726"></script>
     <script src="src/mp/typing.js?v=14.0.0-b3e81a162f"></script>
     <script src="src/mp/dance.js?v=14.0.0-333d1e4929"></script>
-<script src="src/mp/session.js?v=14.0.0-51877f4bd4"></script>
+<script src="src/mp/profile-stats.js?v=14.0.0-c31117caf0"></script>
+<script src="src/mp/friends.js?v=14.0.0-2c9d577029"></script>
+<script src="src/mp/session.js?v=14.0.0-fa2ee05b56"></script>
 <script src="src/mp/interpolation.js?v=14.0.0-1f870d4c33"></script>
 <script src="src/mp/speech-bubble.js?v=14.0.0-9b8f0705e6"></script>
     <script src="src/mp/follow.js?v=14.0.0-0b438de80e"></script>
     <script src="src/mp/emotes.js?v=14.0.0-92ec5b1bf0"></script>
-<script src="src/mp/avatar-pool.js?v=14.0.0-d0a2ceb8ec"></script>
+<script src="src/mp/avatar-pool.js?v=14.0.0-ee8eee671e"></script>
 <script src="src/mp/plaza-pool.js?v=14.0.0-00a3afaea7"></script>
-<script src="src/mp/plaza.js?v=14.0.0-d74d07b108"></script>
-<script src="src/mp/plaza-ui.js?v=14.0.0-15b4e61651"></script>
-<script src="src/mp/town-adapter.js?v=14.0.0-eac0b18a41"></script>
+<script src="src/mp/plaza.js?v=14.0.0-42a421de9c"></script>
+<script src="src/mp/plaza-ui.js?v=14.0.0-a4eb3cf37f"></script>
+<script src="src/mp/town-adapter.js?v=14.0.0-dcd51bf3da"></script>
 <script src="src/mp/party-adapter.js?v=14.0.0-e32d82ea40"></script>
-<script src="src/mp/chat-ui.js?v=14.0.0-5a9de002da"></script>
-<script src="src/mp/rally-ui.js?v=14.0.0-b519291105"></script>
-    <script src="src/mp/player-card.js?v=14.0.0-470f79146f"></script>
-    <script src="src/mp/squad-ui.js?v=14.0.0-7aed382fc9"></script>
-<script src="src/mp/ui.js?v=14.0.0-1265c91f83"></script>
-<script src="src/mp/index.js?v=14.0.0-ca49030d2b"></script>
-<script src="lobby-hub.js?v=14.0.0-28ca01a616"></script>
+<script src="src/mp/chat-ui.js?v=14.0.0-1c2baf2bbc"></script>
+<script src="src/mp/rally-ui.js?v=14.0.0-771a67f01e"></script>
+<script src="src/mp/avatar-badge.js?v=14.0.0-5b12999048"></script>
+<script src="src/mp/friends-ui.js?v=14.0.0-1c4cbdd9fc"></script>
+    <script src="src/mp/player-card.js?v=14.0.0-4d1e5e9c69"></script>
+    <script src="src/mp/squad-ui.js?v=14.0.0-00723df22b"></script>
+<script src="src/mp/ui.js?v=14.0.0-afce69b8bc"></script>
+<script src="src/mp/index.js?v=14.0.0-d20763f827"></script>
+<script src="lobby-hub.js?v=14.0.0-0a7a95c203"></script>
 <script src="character-indicator.js?v=14.0.0-3f0685ce06"></script>
 <template id="canvas-entry-scripts">
 <script src="runner-2d.js?v=14.0.0-534ca0a95f"></script>
@@ -6373,12 +6378,12 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="roadside-scenery.js?v=14.0.0-0b1d9b0745"></script>
 <script src="world-atmosphere.js?v=14.0.0-1bcc3507b2"></script>
 <script type="module" id="elemental-three-runtime-bootstrap">
-    import './vendor/three-r185-bridge.js?v=14.0.0-5687c3a6bc';
+    import './vendor/three-r185-bridge.js?v=14.0.0';
     // Remake core (event bus, pools, resource scopes) -> window.ElementalCore,
     // available before game-runtime.js runs.
-    import './src/core/index.js?v=14.0.0-b5c679ae9f';
+    import './src/core/index.js?v=14.0.0';
     // One-modal-at-a-time overlay manager (remake M3.3).
-    import './src/ui/overlay-manager.js?v=14.0.0-7259722803';
+    import './src/ui/overlay-manager.js?v=14.0.0';
 
     const loadOrderedClassicScript = (src, id) => new Promise((resolve, reject) => {
         const script = document.createElement('script');
@@ -6391,9 +6396,9 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     });
 
     try {
-        await loadOrderedClassicScript('curved-path-system.js?v=14.0.0-be0f5c541b', 'elemental-curved-path-runtime');
+        await loadOrderedClassicScript('curved-path-system.js?v=14.0.0', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-0c2dc89f52', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=14.0.0', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);
