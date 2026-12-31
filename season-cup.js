@@ -1,0 +1,20 @@
+(function(y){"use strict";const h="elemental-season-cup-v1",g={obby:["Party Run","Party Run","coins","altın"],troll:["Troll Obby","Troll Obby","coins","altın"],rise:["Elemental Rise","Elemental Rise","m","m"],runner2d:["2D Run","2D Koşu","pts","puan"],level:["Levels","Seviyeler","pts","puan"],endless:["Endless Run","Sonsuz Koşu","pts","puan"],surf:["Surf & BHOP","Surf & BHOP","coins","altın"]},m=Object.keys(g),b=s=>Number.isSafeInteger(s)&&s>=0&&s<Number.MAX_SAFE_INTEGER;let x,c=!1;function w(){const s=new Date().toISOString().slice(0,7);let n=x;if(!c){let t;try{t=y.localStorage.getItem(h)}catch{c=!0}if(!c)try{n=JSON.parse(t)}catch{n=null}}const r={month:s,boards:{}};if(n?.month===s){for(const t of m){const e=n.boards?.[t];!Array.isArray(e?.top)||!e.top.length||e.top.length>5||!e.top.every(b)||!b(e.runs)||e.runs<e.top.length||!b(e.improvements)||e.improvements>=e.runs||(r.boards[t]={top:e.top.slice().sort((a,d)=>d-a),runs:e.runs,improvements:e.improvements})}m.includes(n.last)&&r.boards[n.last]&&(r.last=n.last)}return r}function O(s,n){if(!m.includes(s)||!Number.isFinite(n)||n<0||(n=Math.floor(n),!b(n)))return null;const r=w(),t=r.boards[s]||={top:[],runs:0,improvements:0},e=t.runs>0&&n>t.top[0];e&&t.improvements++,t.runs++,t.top.push(n),t.top.sort((d,f)=>f-d);const a=t.top.indexOf(n)+1;if(t.top.length>5&&t.top.pop(),r.last=s,x=r,!c)try{y.localStorage.setItem(h,JSON.stringify(r))}catch{c=!0}return{best:t.top[0],target:t.top[0]+1,rank:a<=5?a:null,improved:e}}function k(s,n){if(!s)return;const r=/^tr(?:-|$)/i.test(n),t=(o,i)=>r?i:o,e=w(),a=Object.values(e.boards),d=new Date(e.month+"-01T00:00:00Z"),f=t("en","tr"),E=d.toLocaleDateString(f,{month:"long",year:"numeric",timeZone:"UTC"}),T=new Intl.NumberFormat(f),N=[[t("Finish 5 runs","5 tur bitir"),a.reduce((o,i)=>o+i.runs,0),5],[t("Play 3 modes","3 mod oyna"),a.length,3],[t("Beat your best twice","2 kez rekorunu geç"),a.reduce((o,i)=>o+i.improvements,0),2]],l=s.ownerDocument.createElement("section");l.lang=f,l.className="season-cup",l.style.cssText="display:grid;gap:10px;padding:14px;border-radius:16px;background:linear-gradient(125deg,#152d50,#242044);color:#f4faff;font:600 14px/1.4 system-ui;font-variant-numeric:tabular-nums;min-width:0";const j=o=>g[o][r?1:0],z=c?t("This session only","Yalnızca bu oturum"):t("On this device","Bu cihazda");l.innerHTML=`
+      <div><strong style="font-size:18px;color:#ffda82">${t("Season Cup","Sezon Kupası")}</strong>
+        <div style="color:#c4d6f5">${E} (UTC) / ${z}</div>
+      </div>
+      <div style="display:grid;gap:6px">${N.map(([o,i,p])=>`
+        <div style="display:flex;justify-content:space-between;gap:6px">
+          <span>${o}</span><b style="color:${i>=p?"#70f5c3":"#fff"}">${Math.min(i,p)}/${p}</b>
+        </div>`).join("")}
+      </div>
+      <label style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;border-top:1px solid #ffffff30;padding-top:10px">
+        <strong>${t("My top 5","En iyi 5 turum")}</strong>
+        <select style="flex:1;max-width:100%;min-height:40px;font:inherit;color:white;background:#30466b;border:1px solid #ffffff40;border-radius:10px;padding:4px 8px">
+          ${m.map(o=>`<option value="${o}">${j(o)}</option>`).join("")}
+        </select>
+      </label>
+      <div aria-live="polite"></div>`;const v=l.querySelector("select");v.value=e.last||"obby";const R=l.lastElementChild;function S(){const o=v.value,i=e.boards[o]?.top||[],p=g[o][r?3:2],$=u=>T.format(u)+" "+(u===1&&p==="coins"?"coin":u===1&&p==="pts"?"pt":p);R.innerHTML=i.length?`
+        <div style="color:#70f5c3;margin-bottom:6px">${t("Next target","Sonraki hedef")} <b>${$(i[0]+1)}</b></div>
+        ${i.map(u=>`<div style="display:flex;justify-content:space-between;padding:3px 8px;background:#ffffff0a;margin-top:2px;border-radius:5px">
+          <span>#${i.indexOf(u)+1}</span> <b>${$(u)}</b>
+        </div>`).join("")}`:t("Finish a run to set your first score.","İlk skorun için bir tur bitir.")}v.addEventListener("change",S),S(),s.replaceChildren(l)}y.SeasonCup=Object.freeze({record:O,render:k})})(window);
