@@ -41,7 +41,12 @@
     <link rel="canonical" href="https://elementalrun.com/elemental-run-browser-v1.3/play.html">
     <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=14.0.0-0c2dc89f52" as="script" fetchpriority="high">
+    <link rel="preload" href="game-runtime.js?v=14.0.0-795772dc6b" as="script" fetchpriority="high">
+    <link rel="modulepreload" href="vendor/three-r185-bridge.js?v=14.0.0">
+    <link rel="modulepreload" href="vendor/three.module.min.js">
+    <link rel="modulepreload" href="vendor/three.core.min.js">
+    <link rel="modulepreload" href="src/core/index.js?v=14.0.0">
+    <link rel="modulepreload" href="src/ui/overlay-manager.js?v=14.0.0">
     <link rel="preload" href="vendor/fonts/fredoka-variable.woff2" as="font" type="font/woff2" crossorigin>
     <!-- Hands and run music are the only large assets needed immediately after PLAY. -->
     <meta property="og:type" content="website">
@@ -81,11 +86,12 @@
 
 <script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=14.0.0-4e5153940d";s.async=false;document.head.appendChild(s);})();</script>
 <link rel="stylesheet" href="campaign-run.css?v=14.0.0-a45a008f7f">
-<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-76ed2b0125">
-<link rel="stylesheet" href="lobby-hub.css?v=14.0.0-3f3e086760">
+<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-fc603d27cc">
+<link rel="stylesheet" href="lobby-hub.css?v=14.0.0-a6915c8db7">
 <link rel="stylesheet" href="town-speech.css?v=14.0.0-7d17a2f749">
 <link rel="stylesheet" href="town-ui.css?v=14.0.0-ceef023773">
-<link rel="stylesheet" href="town-stickers.css?v=14.0.0-87351e0875">
+<link rel="stylesheet" href="town-stickers.css?v=14.0.0-c69fe5238d">
+<link rel="stylesheet" href="settings-stickers.css?v=14.0.0-48d561abb1">
 <link rel="stylesheet" href="canvas-mode-ui.css?v=14.0.0-3f9c926021">
 <link rel="stylesheet" href="rise-upgrade-shelf.css?v=14.0.0-742e01bee9">
 <link rel="stylesheet" href="rise-perks.css?v=14.0.0-2d33c2ad53">
@@ -5251,7 +5257,7 @@
         }
     </style>
 <link rel="stylesheet" href="hud-kit.css?v=14.0.0-1901b49ae8">
-<link rel="stylesheet" href="mobile-play.css?v=14.0.0-a959b804a0">
+<link rel="stylesheet" href="mobile-play.css?v=14.0.0-8815446586">
 <style>
 #fps-counter-pill:not([hidden]){
  position:fixed;top:max(12px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));
@@ -6228,7 +6234,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="render-tuning.js?v=14.0.0-c66805e3bc"></script>
 <script src="graphics-engine.js?v=14.0.0-0075559861"></script>
 <script src="mobile-input.js?v=14.0.0-4dfac0c407"></script>
-<script src="audio-system.js?v=14.0.0-a0d223827e"></script>
+<script src="audio-system.js?v=14.0.0-19ee2498e5"></script>
 <script src="level-system.js?v=14.0.0-487121e8de"></script>
 <script src="campaign-run.js?v=14.0.0-ea3a2f58d8"></script>
 <script src="level-ghost-system.js?v=14.0.0-e7df07b6f1"></script>
@@ -6293,26 +6299,38 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
   if (window.ELEMENTAL_POKI_BUILD !== true && !/[?&]platform=poki(?:&|$)/.test(location.search)
       && !/[?&](?:mp=off(?:&|$)|qa(?:=|&|$))/.test(location.search)) {
     window.ELEMENTAL_MP_URL = 'wss://elemental-run-mp.onrender.com/mp';
+    if (window.ELEMENTAL_MP_URL && /^https?:$/.test(location.protocol)
+        && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
+      const mpOrigin = 'https://elemental-run-mp.onrender.com';
+      const link = document.createElement('link');
+      link.rel = 'preconnect';
+      link.href = mpOrigin;
+      link.crossOrigin = 'anonymous';
+      document.head.appendChild(link);
+      try {
+        fetch(mpOrigin + '/healthz', { mode: 'no-cors', priority: 'low', cache: 'no-store' }).catch(() => {});
+      } catch (_) {}
+    }
   }
 </script>
 <script src="src/mp/config.js?v=14.0.0-5d88fb72a6"></script>
 <script src="src/mp/transport.js?v=14.0.0-7bced24096"></script>
-<script src="src/mp/clock.js?v=14.0.0-6c25a14726"></script>
+<script src="src/mp/clock.js?v=14.0.0-ad0738d6aa"></script>
     <script src="src/mp/typing.js?v=14.0.0-b3e81a162f"></script>
     <script src="src/mp/dance.js?v=14.0.0-3f5546b94b"></script>
 <script src="src/mp/profile-stats.js?v=14.0.0-c31117caf0"></script>
 <script src="src/mp/friends.js?v=14.0.0-2c9d577029"></script>
-<script src="src/mp/session.js?v=14.0.0-fa2ee05b56"></script>
+<script src="src/mp/session.js?v=14.0.0-bd90f58d04"></script>
 <script src="src/mp/interpolation.js?v=14.0.0-1f870d4c33"></script>
 <script src="src/mp/speech-bubble.js?v=14.0.0-9633f53cd0"></script>
     <script src="src/mp/follow.js?v=14.0.0-0b438de80e"></script>
     <script src="src/mp/emotes.js?v=14.0.0-92ec5b1bf0"></script>
 <script src="src/mp/vfx-pool.js?v=14.0.0-cf566cc259"></script>
-<script src="src/mp/avatar-pool.js?v=14.0.0-5be392f7da"></script>
+<script src="src/mp/avatar-pool.js?v=14.0.0-15dedd227e"></script>
 <script src="src/mp/plaza-pool.js?v=14.0.0-24db554597"></script>
 <script src="src/mp/plaza.js?v=14.0.0-13fe634202"></script>
 <script src="src/mp/plaza-ui.js?v=14.0.0-a4eb3cf37f"></script>
-<script src="src/mp/town-adapter.js?v=14.0.0-fdf8277fdc"></script>
+<script src="src/mp/town-adapter.js?v=14.0.0-4fe3e1bc38"></script>
 <script src="src/mp/party-adapter.js?v=14.0.0-e32d82ea40"></script>
 <script src="src/mp/chat-ui.js?v=14.0.0-1c2baf2bbc"></script>
 <script src="src/mp/rally-ui.js?v=14.0.0-771a67f01e"></script>
@@ -6320,7 +6338,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/mp/friends-ui.js?v=14.0.0-1c4cbdd9fc"></script>
     <script src="src/mp/player-card.js?v=14.0.0-4d1e5e9c69"></script>
     <script src="src/mp/squad-ui.js?v=14.0.0-00723df22b"></script>
-<script src="src/mp/ui.js?v=14.0.0-afce69b8bc"></script>
+<script src="src/mp/ui.js?v=14.0.0-60248b3c88"></script>
 <script src="src/mp/index.js?v=14.0.0-d20763f827"></script>
 <script src="lobby-hub.js?v=14.0.0-0a7a95c203"></script>
 <script src="character-indicator.js?v=14.0.0-3f0685ce06"></script>
@@ -6341,43 +6359,43 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="rise-debug.js?v=14.0.0-2ee159d1ee"></script>
 </template>
     <script src="canvas-mode-ui.js?v=14.0.0-b6837581dc"></script>
-<script src="surf-architecture.js?v=14.0.0-ca4a105695"></script>
+<script src="surf-architecture.js?v=14.0.0-ca4a105695" fetchpriority="low"></script>
 <script src="cohesive-tree-canopy.js?v=14.0.0-43ac388a8b"></script>
 <script src="procedural-tree-study.js?v=14.0.0-85839c8b09"></script>
-<script src="surf-biomes.js?v=14.0.0-c0c35c7c06"></script>
-<script src="surf-stages.js?v=14.0.0-87b67deb2f"></script>
-<script src="surf-maps.js?v=14.0.0-64cb44945e"></script>
-<script src="surf-shelters.js?v=14.0.0-05e8a863f3"></script>
-<script src="surf-course-polish.js?v=14.0.0-b88944032f"></script>
-<script src="surf-physics.js?v=14.0.0-d552aee416"></script>
-<script src="surf-effects.js?v=14.0.0-a6379e65a4"></script>
-<script src="surf-race.js?v=14.0.0-c74b0d61d6"></script>
-<script src="surf-fx.js?v=14.0.0-4d0a0c8337"></script>
-<script src="surf-vista.js?v=14.0.0-2f15f3d134"></script>
-<script src="surf-run.js?v=14.0.0-43d1a8ad33"></script>
-<script src="obby-course.js?v=14.0.0-250b535eef"></script>
-<script src="party-race.js?v=14.0.0-9e6c75afc6"></script>
-<script src="obby-art.js?v=14.0.0-276ed42247"></script>
-<script src="obby-interface.js?v=14.0.0-34bd8ed4b3"></script>
-<script src="party-environment.js?v=14.0.0-8fe96ae489"></script>
-<script src="troll-lagoon.js?v=14.0.0-7c6b830e1a"></script>
-<script src="troll-workshop.js?v=14.0.0-a3391b04ac"></script>
-<script src="party-studio.js?v=14.0.0-8795426f13"></script>
-<script src="party-fx.js?v=14.0.0-1764a9d256"></script>
-<script src="party-tracks.js?v=14.0.0-c01d2e04d8"></script>
-<script src="party-games.js?v=14.0.0-97c0142bca"></script>
-<script src="party-rivals.js?v=14.0.0-60e973a3f8"></script>
-<script src="party-progress.js?v=14.0.0-39b9451187"></script>
-<script src="party-rounds.js?v=14.0.0-cdf446ed34"></script>
-<script src="party-show.js?v=14.0.0-23d8aa60fa"></script>
-<script src="party-tutorial.js?v=14.0.0-0865b1da26"></script>
-<script src="obby-run.js?v=14.0.0-b730e1f2f5"></script>
-<script src="party-run.js?v=14.0.0-954802261d"></script>
-<script src="troll-obby.js?v=14.0.0-e259ff847a"></script>
-<script src="world-kit.js?v=14.0.0-d30fe77c0d"></script>
-<script src="world-props.js?v=14.0.0-ee754f9969"></script>
-<script src="roadside-scenery.js?v=14.0.0-0b1d9b0745"></script>
-<script src="world-atmosphere.js?v=14.0.0-1bcc3507b2"></script>
+<script src="surf-biomes.js?v=14.0.0-c0c35c7c06" fetchpriority="low"></script>
+<script src="surf-stages.js?v=14.0.0-87b67deb2f" fetchpriority="low"></script>
+<script src="surf-maps.js?v=14.0.0-64cb44945e" fetchpriority="low"></script>
+<script src="surf-shelters.js?v=14.0.0-05e8a863f3" fetchpriority="low"></script>
+<script src="surf-course-polish.js?v=14.0.0-b88944032f" fetchpriority="low"></script>
+<script src="surf-physics.js?v=14.0.0-d552aee416" fetchpriority="low"></script>
+<script src="surf-effects.js?v=14.0.0-a6379e65a4" fetchpriority="low"></script>
+<script src="surf-race.js?v=14.0.0-c74b0d61d6" fetchpriority="low"></script>
+<script src="surf-fx.js?v=14.0.0-4d0a0c8337" fetchpriority="low"></script>
+<script src="surf-vista.js?v=14.0.0-2f15f3d134" fetchpriority="low"></script>
+<script src="surf-run.js?v=14.0.0-43d1a8ad33" fetchpriority="low"></script>
+<script src="obby-course.js?v=14.0.0-250b535eef" fetchpriority="low"></script>
+<script src="party-race.js?v=14.0.0-9e6c75afc6" fetchpriority="low"></script>
+<script src="obby-art.js?v=14.0.0-276ed42247" fetchpriority="low"></script>
+<script src="obby-interface.js?v=14.0.0-34bd8ed4b3" fetchpriority="low"></script>
+<script src="party-environment.js?v=14.0.0-8fe96ae489" fetchpriority="low"></script>
+<script src="troll-lagoon.js?v=14.0.0-7c6b830e1a" fetchpriority="low"></script>
+<script src="troll-workshop.js?v=14.0.0-a3391b04ac" fetchpriority="low"></script>
+<script src="party-studio.js?v=14.0.0-8795426f13" fetchpriority="low"></script>
+<script src="party-fx.js?v=14.0.0-1764a9d256" fetchpriority="low"></script>
+<script src="party-tracks.js?v=14.0.0-c01d2e04d8" fetchpriority="low"></script>
+<script src="party-games.js?v=14.0.0-97c0142bca" fetchpriority="low"></script>
+<script src="party-rivals.js?v=14.0.0-60e973a3f8" fetchpriority="low"></script>
+<script src="party-progress.js?v=14.0.0-39b9451187" fetchpriority="low"></script>
+<script src="party-rounds.js?v=14.0.0-cdf446ed34" fetchpriority="low"></script>
+<script src="party-show.js?v=14.0.0-23d8aa60fa" fetchpriority="low"></script>
+<script src="party-tutorial.js?v=14.0.0-0865b1da26" fetchpriority="low"></script>
+<script src="obby-run.js?v=14.0.0-b730e1f2f5" fetchpriority="low"></script>
+<script src="party-run.js?v=14.0.0-954802261d" fetchpriority="low"></script>
+<script src="troll-obby.js?v=14.0.0-e259ff847a" fetchpriority="low"></script>
+<script src="world-kit.js?v=14.0.0-d30fe77c0d" fetchpriority="low"></script>
+<script src="world-props.js?v=14.0.0-ee754f9969" fetchpriority="low"></script>
+<script src="roadside-scenery.js?v=14.0.0-0b1d9b0745" fetchpriority="low"></script>
+<script src="world-atmosphere.js?v=14.0.0-1bcc3507b2" fetchpriority="low"></script>
 <script type="module" id="elemental-three-runtime-bootstrap">
     import './vendor/three-r185-bridge.js?v=14.0.0';
     // Remake core (event bus, pools, resource scopes) -> window.ElementalCore,
@@ -6399,7 +6417,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     try {
         await loadOrderedClassicScript('curved-path-system.js?v=14.0.0', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=14.0.0', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-795772dc6b', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);
