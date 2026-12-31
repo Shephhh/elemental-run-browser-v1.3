@@ -41,7 +41,7 @@
     <link rel="canonical" href="https://elementalrun.com/elemental-run-browser-v1.3/play.html">
     <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=14.0.0-795772dc6b" as="script" fetchpriority="high">
+    <link rel="preload" href="game-runtime.js?v=14.0.0-a43cde4510" as="script" fetchpriority="high">
     <link rel="modulepreload" href="vendor/three-r185-bridge.js?v=14.0.0">
     <link rel="modulepreload" href="vendor/three.module.min.js">
     <link rel="modulepreload" href="vendor/three.core.min.js">
@@ -86,10 +86,10 @@
 
 <script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=14.0.0-4e5153940d";s.async=false;document.head.appendChild(s);})();</script>
 <link rel="stylesheet" href="campaign-run.css?v=14.0.0-a45a008f7f">
-<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-26462a5508">
+<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-402ddf7443">
 <link rel="stylesheet" href="lobby-hub.css?v=14.0.0-a6915c8db7">
 <link rel="stylesheet" href="town-speech.css?v=14.0.0-7d17a2f749">
-<link rel="stylesheet" href="town-ui.css?v=14.0.0-a99880d022">
+<link rel="stylesheet" href="town-ui.css?v=14.0.0-687727ce7d">
 <link rel="stylesheet" href="town-stickers.css?v=14.0.0-1e93aadd9f">
 <link rel="stylesheet" href="settings-stickers.css?v=14.0.0-48d561abb1">
 <link rel="stylesheet" href="canvas-mode-ui.css?v=14.0.0-3f9c926021">
@@ -6320,7 +6320,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     <script src="src/mp/dance.js?v=14.0.0-3f5546b94b"></script>
 <script src="src/mp/profile-stats.js?v=14.0.0-c31117caf0"></script>
 <script src="src/mp/friends.js?v=14.0.0-2c9d577029"></script>
-<script src="src/mp/session.js?v=14.0.0-bd90f58d04"></script>
+<script src="src/mp/session.js?v=14.0.0-ceffd305e4"></script>
 <script src="src/mp/interpolation.js?v=14.0.0-1f870d4c33"></script>
 <script src="src/mp/speech-bubble.js?v=14.0.0-9633f53cd0"></script>
     <script src="src/mp/follow.js?v=14.0.0-0b438de80e"></script>
@@ -6328,19 +6328,19 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/mp/vfx-pool.js?v=14.0.0-cf566cc259"></script>
 <script src="src/mp/avatar-pool.js?v=14.0.0-15dedd227e"></script>
 <script src="src/mp/plaza-pool.js?v=14.0.0-24db554597"></script>
-<script src="src/mp/plaza.js?v=14.0.0-13fe634202"></script>
+<script src="src/mp/plaza.js?v=14.0.0-f4d887cb16"></script>
 <script src="src/mp/plaza-ui.js?v=14.0.0-a4eb3cf37f"></script>
-<script src="src/mp/town-adapter.js?v=14.0.0-4fe3e1bc38"></script>
-<script src="src/mp/party-adapter.js?v=14.0.0-e32d82ea40"></script>
+<script src="src/mp/town-adapter.js?v=14.0.0-cd64a8d6ac"></script>
+<script src="src/mp/party-adapter.js?v=14.0.0-8ae30b1fac"></script>
 <script src="src/mp/chat-ui.js?v=14.0.0-1c2baf2bbc"></script>
 <script src="src/mp/rally-ui.js?v=14.0.0-771a67f01e"></script>
 <script src="src/mp/avatar-badge.js?v=14.0.0-fcad52fa55"></script>
 <script src="src/mp/friends-ui.js?v=14.0.0-1c4cbdd9fc"></script>
     <script src="src/mp/player-card.js?v=14.0.0-4d1e5e9c69"></script>
     <script src="src/mp/squad-ui.js?v=14.0.0-00723df22b"></script>
-<script src="src/mp/ui.js?v=14.0.0-74c2480ded"></script>
-<script src="src/mp/index.js?v=14.0.0-d20763f827"></script>
-<script src="lobby-hub.js?v=14.0.0-0a7a95c203"></script>
+<script src="src/mp/ui.js?v=14.0.0-ec47de6cc7"></script>
+<script src="src/mp/index.js?v=14.0.0-f70f90ba34"></script>
+<script src="lobby-hub.js?v=14.0.0-30cff31308"></script>
 <script src="character-indicator.js?v=14.0.0-3f0685ce06"></script>
 <template id="canvas-entry-scripts">
 <script src="runner-2d.js?v=14.0.0-534ca0a95f"></script>
@@ -6384,13 +6384,13 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="party-fx.js?v=14.0.0-1764a9d256" fetchpriority="low"></script>
 <script src="party-tracks.js?v=14.0.0-c01d2e04d8" fetchpriority="low"></script>
 <script src="party-games.js?v=14.0.0-97c0142bca" fetchpriority="low"></script>
-<script src="party-rivals.js?v=14.0.0-60e973a3f8" fetchpriority="low"></script>
+<script src="party-rivals.js?v=14.0.0-721fa62f8d" fetchpriority="low"></script>
 <script src="party-progress.js?v=14.0.0-39b9451187" fetchpriority="low"></script>
 <script src="party-rounds.js?v=14.0.0-cdf446ed34" fetchpriority="low"></script>
 <script src="party-show.js?v=14.0.0-23d8aa60fa" fetchpriority="low"></script>
 <script src="party-tutorial.js?v=14.0.0-0865b1da26" fetchpriority="low"></script>
-<script src="obby-run.js?v=14.0.0-b730e1f2f5" fetchpriority="low"></script>
-<script src="party-run.js?v=14.0.0-954802261d" fetchpriority="low"></script>
+<script src="obby-run.js?v=14.0.0-6e4b2adff2" fetchpriority="low"></script>
+<script src="party-run.js?v=14.0.0-deb14be43c" fetchpriority="low"></script>
 <script src="troll-obby.js?v=14.0.0-e259ff847a" fetchpriority="low"></script>
 <script src="world-kit.js?v=14.0.0-d30fe77c0d" fetchpriority="low"></script>
 <script src="world-props.js?v=14.0.0-ee754f9969" fetchpriority="low"></script>
@@ -6417,7 +6417,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     try {
         await loadOrderedClassicScript('curved-path-system.js?v=14.0.0', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-795772dc6b', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-a43cde4510', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);
