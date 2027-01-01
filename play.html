@@ -41,7 +41,7 @@
     <link rel="canonical" href="https://elementalrun.com/elemental-run-browser-v1.3/play.html">
     <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=14.0.0-51b8686e39" as="script" fetchpriority="high">
+    <link rel="preload" href="game-runtime.js?v=14.0.0-86991a3785" as="script" fetchpriority="high">
     <link rel="modulepreload" href="vendor/three-r185-bridge.js?v=14.0.0-5687c3a6bc">
     <link rel="modulepreload" href="vendor/three.module.min.js">
     <link rel="modulepreload" href="vendor/three.core.min.js">
@@ -99,9 +99,9 @@
 <link rel="stylesheet" href="rise-perks.css?v=14.0.0-2d33c2ad53">
 <link rel="stylesheet" href="run-career.css?v=14.0.0-28818b9839">
 <link rel="stylesheet" href="achievements.css?v=14.0.0-54af129f79">
-<link rel="stylesheet" href="player-home.css?v=14.0.0-fda3a207d0">
-<link rel="stylesheet" href="park-editor.css?v=14.0.0-fbe1e83d46">
-<link rel="stylesheet" href="creative-workshop.css?v=14.0.0-39ab127159">
+<link rel="stylesheet" href="player-home.css?v=14.0.0-84f31a21d7">
+<link rel="stylesheet" href="park-editor.css?v=14.0.0-8059e342e4">
+<link rel="stylesheet" href="creative-workshop.css?v=14.0.0-f9ebc985fb">
 <link rel="stylesheet" href="run-club.css?v=14.0.0-3ac9ce2032">
 <link rel="stylesheet" href="player-progress.css?v=14.0.0-b14b3fe6fc">
 <link rel="stylesheet" href="guide-hand.css?v=14.0.0-85dc9a5b6f">
@@ -6249,7 +6249,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="game-config.js?v=14.0.0-68259eefea"></script>
 <script src="glove-mastery.js?v=14.0.0-8e12a5eaa8"></script>
 <script>(function(){var C=["en","it","es-ES","fr","de","ar","pt-BR","da","nl","zh-Hant","ko","pl","no","ro","th","uk","el","sv","zh-Hans","bg","id","fi","ja","es-419","hu","pt-PT","ru","tr","vi","cs"],LA=["AR","BO","CL","CO","CR","CU","DO","EC","SV","GT","HN","MX","NI","PA","PY","PE","PR","UY","VE"],c='en';function tag(t){t=String(t||'').trim().replace('_','-');if(!t)return null;var p=t.split('-'),b=p[0].toLowerCase(),r='';for(var i=1;i<p.length;i++)if(/^[A-Za-z]{2}$/.test(p[i])&&p[i].toLowerCase()!==b){r=p[i].toUpperCase();break;}if(b==='zh')return /hant/i.test(t)||r==='TW'||r==='HK'||r==='MO'?'zh-Hant':'zh-Hans';if(b==='es')return LA.indexOf(r)>=0?'es-419':'es-ES';if(b==='pt')return r==='PT'?'pt-PT':'pt-BR';if(b==='nb'||b==='nn')return 'no';for(var j=0;j<C.length;j++)if(C[j].toLowerCase()===b)return C[j];return null;}try{var s=JSON.parse(localStorage.getItem("elemental-run-steam-menu-state-v1")||'null');if(s){var x=s.language||'en';c=C.indexOf(x)>=0?x:(tag(x)||'en');}else{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language];for(var k=0;k<ls.length;k++){var d=tag(ls[k]);if(d){c=d;break;}}}}catch(e){}if(c!=='en'&&C.indexOf(c)>=0)document.write('<script src="assets/lang/'+c+'.js?v=14.0.0"><\/script>');})();</script>
-<script src="game-localization.js?v=14.0.0-fd0ae1aaf7"></script>
+<script src="game-localization.js?v=14.0.0-946a037800"></script>
 <script src="map-environments.js?v=14.0.0-00f8042bfd"></script>
 <script src="render-tuning.js?v=14.0.0-c66805e3bc"></script>
 <script src="graphics-engine.js?v=14.0.0-0075559861"></script>
@@ -6274,23 +6274,35 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="season-cup.js?v=14.0.0-0b2b1e2940"></script>
 <script src="run-career.js?v=14.0.0-b9a7e1382e"></script>
 <script src="achievements.js?v=14.0.0-588264b643"></script>
-<script src="player-home.js?v=14.0.0-4a4bae37ce"></script>
-<script src="park-editor.js?v=14.0.0-cd1123107f"></script>
-<script src="creative-workshop.js?v=14.0.0-0364a680fe"></script>
+<script src="src/creative/home/catalog.js?v=14.0.0-52392f4d81"></script>
+<script src="src/creative/home/codec.js?v=14.0.0-d840df647c"></script>
+<script src="src/creative/park/tiles.js?v=14.0.0-0609b58b38"></script>
+<script src="src/creative/park/physics.js?v=14.0.0-d40bfcbae3"></script>
+<script src="src/creative/park/codec.js?v=14.0.0-ee38518a5b"></script>
+<script src="player-home.js?v=14.0.0-a1d638c841"></script>
+<script src="park-editor.js?v=14.0.0-89038aaf38"></script>
+<script src="creative-workshop.js?v=14.0.0-fa33c22a3e"></script>
+<script src="src/creative/resources.js?v=14.0.0-05f5904d53"></script>
+<script src="src/creative/runtime.js?v=14.0.0-9170080111"></script>
+<script src="src/creative/home/furniture-3d.js?v=14.0.0-00a4fbf5f8"></script>
+<script src="src/creative/home/view-3d.js?v=14.0.0-f7acdb93f8"></script>
+<script src="src/creative/park/view-3d.js?v=14.0.0-12d4233c9f"></script>
+<script src="src/creative/share.js?v=14.0.0-b516a83354"></script>
+<script src="src/creative/gallery.js?v=14.0.0-465fab8292"></script>
 <script src="run-club.js?v=14.0.0-a668c6a1cc"></script>
 <script src="player-progress.js?v=14.0.0-4f28b3c45b"></script>
 <script src="concourse-art.js?v=14.0.0-71d439104a"></script>
 <script src="mode-concourse.js?v=14.0.0-0c53d75d15"></script>
-<script src="town-layout.js?v=14.0.0-27d015d086"></script>
+<script src="town-layout.js?v=14.0.0-159e141673"></script>
 <script src="town-art.js?v=14.0.0-47b6d3f29e"></script>
-<script src="town-symbols.js?v=14.0.0-c3b233dea9"></script>
+<script src="town-symbols.js?v=14.0.0-07b8c67760"></script>
 <template id="town-entry-scripts">
 <script src="town-halls.js?v=14.0.0-5242942065"></script>
-    <script src="town-landmarks.js?v=14.0.0-b53fc8ca19"></script>
-<script src="town-world.js?v=14.0.0-d90e78587b"></script>
+    <script src="town-landmarks.js?v=14.0.0-c65961dcef"></script>
+<script src="town-world.js?v=14.0.0-d87dc53715"></script>
 <script src="town-architecture.js?v=14.0.0-409f0a23da"></script>
-<script src="town-gardens.js?v=14.0.0-813b5cd4c3"></script>
-<script src="town-quarters.js?v=14.0.0-0e4331c5cf"></script>
+<script src="town-gardens.js?v=14.0.0-68cdcc2890"></script>
+<script src="town-quarters.js?v=14.0.0-97c7cec2b0"></script>
 <script src="town-assets.js?v=14.0.0-b74c47f360"></script>
 <script src="town-game-session.js?v=14.0.0-bdaa4f863b"></script>
 <script src="town-games/core-art.js?v=14.0.0-140d47deed"></script>
@@ -6341,7 +6353,8 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/mp/profile-stats.js?v=14.0.0-c31117caf0"></script>
 <script src="src/mp/friends.js?v=14.0.0-2c9d577029"></script>
 <script src="src/mp/live-runs.js?v=14.0.0-456f85e36d"></script>
-<script src="src/mp/session.js?v=14.0.0-a6cd61163a"></script>
+<script src="src/mp/session.js?v=14.0.0-e473320ccd"></script>
+<script src="src/mp/creative.js?v=14.0.0-112a05aaef"></script>
 <script src="src/mp/interpolation.js?v=14.0.0-1f870d4c33"></script>
 <script src="src/mp/speech-bubble.js?v=14.0.0-9633f53cd0"></script>
     <script src="src/mp/follow.js?v=14.0.0-0b438de80e"></script>
@@ -6357,11 +6370,11 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/mp/rally-ui.js?v=14.0.0-771a67f01e"></script>
 <script src="src/mp/avatar-badge.js?v=14.0.0-fcad52fa55"></script>
 <script src="src/mp/friends-ui.js?v=14.0.0-1c4cbdd9fc"></script>
-    <script src="src/mp/player-card.js?v=14.0.0-4d1e5e9c69"></script>
+    <script src="src/mp/player-card.js?v=14.0.0-a1e414cce7"></script>
     <script src="src/mp/squad-ui.js?v=14.0.0-48313fa356"></script>
 <script src="src/mp/ui.js?v=14.0.0-58eee02477"></script>
 <script src="src/mp/index.js?v=14.0.0-33905c2e00"></script>
-<script src="lobby-hub.js?v=14.0.0-9f0fdce29c"></script>
+<script src="lobby-hub.js?v=14.0.0-77b10e17f5"></script>
 <script src="character-indicator.js?v=14.0.0-3f0685ce06"></script>
 <template id="canvas-entry-scripts">
 <script src="runner-2d.js?v=14.0.0-7f21723552"></script>
@@ -6438,7 +6451,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     try {
         await loadOrderedClassicScript('curved-path-system.js?v=14.0.0-be0f5c541b', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-51b8686e39', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-86991a3785', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);
