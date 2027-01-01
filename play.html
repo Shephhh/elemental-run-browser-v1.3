@@ -41,7 +41,7 @@
     <link rel="canonical" href="https://elementalrun.com/elemental-run-browser-v1.3/play.html">
     <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=14.0.0-86991a3785" as="script" fetchpriority="high">
+    <link rel="preload" href="game-runtime.js?v=14.0.0-777ffbf2c8" as="script" fetchpriority="high">
     <link rel="modulepreload" href="vendor/three-r185-bridge.js?v=14.0.0-5687c3a6bc">
     <link rel="modulepreload" href="vendor/three.module.min.js">
     <link rel="modulepreload" href="vendor/three.core.min.js">
@@ -99,9 +99,11 @@
 <link rel="stylesheet" href="rise-perks.css?v=14.0.0-2d33c2ad53">
 <link rel="stylesheet" href="run-career.css?v=14.0.0-28818b9839">
 <link rel="stylesheet" href="achievements.css?v=14.0.0-54af129f79">
-<link rel="stylesheet" href="player-home.css?v=14.0.0-84f31a21d7">
-<link rel="stylesheet" href="park-editor.css?v=14.0.0-8059e342e4">
-<link rel="stylesheet" href="creative-workshop.css?v=14.0.0-f9ebc985fb">
+<link rel="stylesheet" href="player-home.css?v=14.0.0-16267d1c29">
+<link rel="stylesheet" href="park-editor.css?v=14.0.0-b36a6a5b3c">
+<link rel="stylesheet" href="src/creative/home/walk.css?v=14.0.0-913d633f70">
+<link rel="stylesheet" href="src/creative/park/studio.css?v=14.0.0-955135f54c">
+<link rel="stylesheet" href="creative-workshop.css?v=14.0.0-890f12ebc5">
 <link rel="stylesheet" href="run-club.css?v=14.0.0-3ac9ce2032">
 <link rel="stylesheet" href="player-progress.css?v=14.0.0-b14b3fe6fc">
 <link rel="stylesheet" href="guide-hand.css?v=14.0.0-85dc9a5b6f">
@@ -6279,14 +6281,16 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/creative/park/tiles.js?v=14.0.0-0609b58b38"></script>
 <script src="src/creative/park/physics.js?v=14.0.0-d40bfcbae3"></script>
 <script src="src/creative/park/codec.js?v=14.0.0-ee38518a5b"></script>
-<script src="player-home.js?v=14.0.0-a1d638c841"></script>
-<script src="park-editor.js?v=14.0.0-89038aaf38"></script>
-<script src="creative-workshop.js?v=14.0.0-fa33c22a3e"></script>
+<script src="player-home.js?v=14.0.0-7c50580ae0"></script>
+<script src="park-editor.js?v=14.0.0-11635d4067"></script>
+<script src="creative-workshop.js?v=14.0.0-5ba4666184"></script>
 <script src="src/creative/resources.js?v=14.0.0-05f5904d53"></script>
-<script src="src/creative/runtime.js?v=14.0.0-9170080111"></script>
-<script src="src/creative/home/furniture-3d.js?v=14.0.0-00a4fbf5f8"></script>
-<script src="src/creative/home/view-3d.js?v=14.0.0-f7acdb93f8"></script>
-<script src="src/creative/park/view-3d.js?v=14.0.0-12d4233c9f"></script>
+<script src="src/creative/runtime.js?v=14.0.0-8a6b5cadfc"></script>
+<script src="src/creative/home/furniture-3d.js?v=14.0.0-ef5a6a0636"></script>
+<script src="src/creative/home/view-3d.js?v=14.0.0-fac86bc1ef"></script>
+<script src="src/creative/park/spatial.js?v=14.0.0-492f6f03f8"></script>
+<script src="src/creative/park/art.js?v=14.0.0-d8f7c4e741"></script>
+<script src="src/creative/park/studio.js?v=14.0.0-4162962658"></script>
 <script src="src/creative/share.js?v=14.0.0-b516a83354"></script>
 <script src="src/creative/gallery.js?v=14.0.0-465fab8292"></script>
 <script src="run-club.js?v=14.0.0-a668c6a1cc"></script>
@@ -6353,8 +6357,9 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/mp/profile-stats.js?v=14.0.0-c31117caf0"></script>
 <script src="src/mp/friends.js?v=14.0.0-2c9d577029"></script>
 <script src="src/mp/live-runs.js?v=14.0.0-456f85e36d"></script>
-<script src="src/mp/session.js?v=14.0.0-e473320ccd"></script>
-<script src="src/mp/creative.js?v=14.0.0-112a05aaef"></script>
+<script src="src/mp/session.js?v=14.0.0-54ac14faed"></script>
+<script src="src/mp/work-live.js?v=14.0.0-f6a7948695"></script>
+<script src="src/mp/creative.js?v=14.0.0-34b7b6fe5a"></script>
 <script src="src/mp/interpolation.js?v=14.0.0-1f870d4c33"></script>
 <script src="src/mp/speech-bubble.js?v=14.0.0-9633f53cd0"></script>
     <script src="src/mp/follow.js?v=14.0.0-0b438de80e"></script>
