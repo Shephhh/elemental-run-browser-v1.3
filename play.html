@@ -41,7 +41,7 @@
     <link rel="canonical" href="https://elementalrun.com/elemental-run-browser-v1.3/play.html">
     <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=14.0.0-71fba73017" as="script" fetchpriority="high">
+    <link rel="preload" href="game-runtime.js?v=14.0.0-e3eb9e09c9" as="script" fetchpriority="high">
     <link rel="modulepreload" href="vendor/three-r185-bridge.js?v=14.0.0-5687c3a6bc">
     <link rel="modulepreload" href="vendor/three.module.min.js">
     <link rel="modulepreload" href="vendor/three.core.min.js">
@@ -6425,7 +6425,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     try {
         await loadOrderedClassicScript('curved-path-system.js?v=14.0.0-be0f5c541b', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-71fba73017', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-e3eb9e09c9', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);
