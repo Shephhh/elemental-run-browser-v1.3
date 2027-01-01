@@ -86,7 +86,8 @@
 
 <script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=14.0.0-4e5153940d";s.async=false;document.head.appendChild(s);})();</script>
 <link rel="stylesheet" href="campaign-run.css?v=14.0.0-a45a008f7f">
-<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-40ead9734c">
+<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-09ee7fe40d">
+<link rel="stylesheet" href="src/mp/regions.css?v=14.0.0-07b5d51f2f">
 <link rel="stylesheet" href="lobby-hub.css?v=14.0.0-a6915c8db7">
 <link rel="stylesheet" href="town-speech.css?v=14.0.0-7d17a2f749">
 <link rel="stylesheet" href="town-ui.css?v=14.0.0-687727ce7d">
@@ -95,11 +96,11 @@
 <link rel="stylesheet" href="canvas-mode-ui.css?v=14.0.0-98352b58d9">
 <link rel="stylesheet" href="rise-upgrade-shelf.css?v=14.0.0-742e01bee9">
 <link rel="stylesheet" href="rise-perks.css?v=14.0.0-2d33c2ad53">
-<link rel="stylesheet" href="run-career.css?v=14.0.0-b8b1463ea0">
-<link rel="stylesheet" href="achievements.css?v=14.0.0-23d8b9c52f">
-<link rel="stylesheet" href="player-home.css?v=14.0.0-ab83b13a70">
-<link rel="stylesheet" href="park-editor.css?v=14.0.0-3b49712be9">
-<link rel="stylesheet" href="run-club.css?v=14.0.0-526f719e44">
+<link rel="stylesheet" href="run-career.css?v=14.0.0-134bb08e76">
+<link rel="stylesheet" href="achievements.css?v=14.0.0-c552894985">
+<link rel="stylesheet" href="player-home.css?v=14.0.0-d077cbe37a">
+<link rel="stylesheet" href="park-editor.css?v=14.0.0-7bc15d6da5">
+<link rel="stylesheet" href="run-club.css?v=14.0.0-efc5723348">
 <link rel="stylesheet" href="player-progress.css?v=14.0.0-b14b3fe6fc">
 <link rel="stylesheet" href="guide-hand.css?v=14.0.0-85dc9a5b6f">
 <link rel="stylesheet" href="rise-run.css?v=14.0.0-5c9273a0b6">
@@ -6257,12 +6258,12 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="journey.js?v=14.0.0-0226091767"></script>
 <script src="glasses-gift.js?v=14.0.0-6d1fda373f"></script>
 <script src="dont-leave.js?v=14.0.0-24542a860b"></script>
-<script src="season-cup.js?v=14.0.0-e89b2737ce"></script>
-<script src="run-career.js?v=14.0.0-85a53f128f"></script>
-<script src="achievements.js?v=14.0.0-7a13af707a"></script>
+<script src="season-cup.js?v=14.0.0-0b2b1e2940"></script>
+<script src="run-career.js?v=14.0.0-727380cf9e"></script>
+<script src="achievements.js?v=14.0.0-5b03e82599"></script>
 <script src="player-home.js?v=14.0.0-5cbda987bc"></script>
 <script src="park-editor.js?v=14.0.0-d1db313143"></script>
-<script src="run-club.js?v=14.0.0-ac2717ba9f"></script>
+<script src="run-club.js?v=14.0.0-0ba5bd5565"></script>
 <script src="player-progress.js?v=14.0.0-825949fb48"></script>
 <script src="concourse-art.js?v=14.0.0-71d439104a"></script>
 <script src="mode-concourse.js?v=14.0.0-0c53d75d15"></script>
@@ -6307,13 +6308,14 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/mp/shared/friends-rules.js?v=14.0.0-bcc798c2bb"></script>
 <script src="src/mp/shared/plaza-layout.js?v=14.0.0-05e13fd543"></script>
 <script src="src/mp/shared/plaza-rules.js?v=14.0.0-be4d392c5a"></script>
+<script src="src/mp/regions.js?v=14.0.0-6438802f08"></script>
 <script>
   if (window.ELEMENTAL_POKI_BUILD !== true && !/[?&]platform=poki(?:&|$)/.test(location.search)
       && !/[?&](?:mp=off(?:&|$)|qa(?:=|&|$))/.test(location.search)) {
     window.ELEMENTAL_MP_URL = 'wss://elemental-run-eu.onrender.com/mp';
     if (window.ELEMENTAL_MP_URL && /^https?:$/.test(location.protocol)
         && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
-      const mpOrigin = 'https://elemental-run-eu.onrender.com';
+      const mpOrigin = MPRegions.choose(window.ELEMENTAL_MP_URL).replace('wss:', 'https:').replace(/\/mp$/, '');
       const link = document.createElement('link');
       link.rel = 'preconnect';
       link.href = mpOrigin;
@@ -6350,8 +6352,8 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/mp/friends-ui.js?v=14.0.0-1c4cbdd9fc"></script>
     <script src="src/mp/player-card.js?v=14.0.0-4d1e5e9c69"></script>
     <script src="src/mp/squad-ui.js?v=14.0.0-48313fa356"></script>
-<script src="src/mp/ui.js?v=14.0.0-b55bd782b9"></script>
-<script src="src/mp/index.js?v=14.0.0-1218eed2ec"></script>
+<script src="src/mp/ui.js?v=14.0.0-44c64b396a"></script>
+<script src="src/mp/index.js?v=14.0.0-7e8cf98b00"></script>
 <script src="lobby-hub.js?v=14.0.0-a03853acf6"></script>
 <script src="character-indicator.js?v=14.0.0-3f0685ce06"></script>
 <template id="canvas-entry-scripts">
