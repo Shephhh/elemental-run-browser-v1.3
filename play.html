@@ -41,7 +41,7 @@
     <link rel="canonical" href="https://elementalrun.com/elemental-run-browser-v1.3/play.html">
     <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=14.0.0-f7701a2e80" as="script" fetchpriority="high">
+    <link rel="preload" href="game-runtime.js?v=14.0.0-71fba73017" as="script" fetchpriority="high">
     <link rel="modulepreload" href="vendor/three-r185-bridge.js?v=14.0.0-5687c3a6bc">
     <link rel="modulepreload" href="vendor/three.module.min.js">
     <link rel="modulepreload" href="vendor/three.core.min.js">
@@ -86,8 +86,9 @@
 
 <script>/* Dev-only perf overlay: ?perf=1 (stats need localhost) */(function(){if(!/[?&]perf=1(&|$)/.test(location.search))return;var s=document.createElement("script");s.src="perf-hud.js?v=14.0.0-4e5153940d";s.async=false;document.head.appendChild(s);})();</script>
 <link rel="stylesheet" href="campaign-run.css?v=14.0.0-a45a008f7f">
-<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-09ee7fe40d">
-<link rel="stylesheet" href="src/mp/regions.css?v=14.0.0-07b5d51f2f">
+<link rel="stylesheet" href="src/mp/multiplayer.css?v=14.0.0-a178d9a14d">
+<link rel="stylesheet" href="src/mp/live-runs.css?v=14.0.0-187db855f8">
+<link rel="stylesheet" href="src/mp/regions.css?v=14.0.0-01998eb718">
 <link rel="stylesheet" href="lobby-hub.css?v=14.0.0-a6915c8db7">
 <link rel="stylesheet" href="town-speech.css?v=14.0.0-7d17a2f749">
 <link rel="stylesheet" href="town-ui.css?v=14.0.0-687727ce7d">
@@ -5263,7 +5264,7 @@
         }
     </style>
 <link rel="stylesheet" href="hud-kit.css?v=14.0.0-1901b49ae8">
-<link rel="stylesheet" href="mobile-play.css?v=14.0.0-a039183212">
+<link rel="stylesheet" href="mobile-play.css?v=14.0.0-b9c8327fb2">
 <style>
 #fps-counter-pill:not([hidden]){
  position:fixed;top:max(12px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));
@@ -6308,22 +6309,14 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="src/mp/shared/friends-rules.js?v=14.0.0-bcc798c2bb"></script>
 <script src="src/mp/shared/plaza-layout.js?v=14.0.0-05e13fd543"></script>
 <script src="src/mp/shared/plaza-rules.js?v=14.0.0-be4d392c5a"></script>
-<script src="src/mp/regions.js?v=14.0.0-6438802f08"></script>
+<script src="src/mp/regions.js?v=14.0.0-6ea32dc14d"></script>
 <script>
   if (window.ELEMENTAL_POKI_BUILD !== true && !/[?&]platform=poki(?:&|$)/.test(location.search)
       && !/[?&](?:mp=off(?:&|$)|qa(?:=|&|$))/.test(location.search)) {
     window.ELEMENTAL_MP_URL = 'wss://elemental-run-eu.onrender.com/mp';
     if (window.ELEMENTAL_MP_URL && /^https?:$/.test(location.protocol)
         && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
-      const mpOrigin = MPRegions.choose(window.ELEMENTAL_MP_URL).replace('wss:', 'https:').replace(/\/mp$/, '');
-      const link = document.createElement('link');
-      link.rel = 'preconnect';
-      link.href = mpOrigin;
-      link.crossOrigin = 'anonymous';
-      document.head.appendChild(link);
-      try {
-        fetch(mpOrigin + '/healthz', { mode: 'no-cors', priority: 'low', cache: 'no-store' }).catch(() => {});
-      } catch (_) {}
+      MPRegions.warm(window.ELEMENTAL_MP_URL);
     }
   }
 </script>
@@ -6334,40 +6327,41 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     <script src="src/mp/dance.js?v=14.0.0-3f5546b94b"></script>
 <script src="src/mp/profile-stats.js?v=14.0.0-c31117caf0"></script>
 <script src="src/mp/friends.js?v=14.0.0-2c9d577029"></script>
-<script src="src/mp/session.js?v=14.0.0-ed9f5ec779"></script>
+<script src="src/mp/live-runs.js?v=14.0.0-60f656e5a1"></script>
+<script src="src/mp/session.js?v=14.0.0-a6cd61163a"></script>
 <script src="src/mp/interpolation.js?v=14.0.0-1f870d4c33"></script>
 <script src="src/mp/speech-bubble.js?v=14.0.0-9633f53cd0"></script>
     <script src="src/mp/follow.js?v=14.0.0-0b438de80e"></script>
     <script src="src/mp/emotes.js?v=14.0.0-92ec5b1bf0"></script>
 <script src="src/mp/vfx-pool.js?v=14.0.0-cf566cc259"></script>
-<script src="src/mp/avatar-pool.js?v=14.0.0-15dedd227e"></script>
+<script src="src/mp/avatar-pool.js?v=14.0.0-6e4997f3a6"></script>
 <script src="src/mp/plaza-pool.js?v=14.0.0-24db554597"></script>
-<script src="src/mp/plaza.js?v=14.0.0-864058921e"></script>
-<script src="src/mp/plaza-ui.js?v=14.0.0-7deb00002e"></script>
-<script src="src/mp/town-adapter.js?v=14.0.0-5f6fd033be"></script>
+<script src="src/mp/plaza.js?v=14.0.0-dd27a7bf8b"></script>
+<script src="src/mp/plaza-ui.js?v=14.0.0-b3a43b834e"></script>
+<script src="src/mp/town-adapter.js?v=14.0.0-1413d37bff"></script>
 <script src="src/mp/party-adapter.js?v=14.0.0-036d17f336"></script>
-<script src="src/mp/chat-ui.js?v=14.0.0-1c2baf2bbc"></script>
+<script src="src/mp/chat-ui.js?v=14.0.0-a73abd6a82"></script>
 <script src="src/mp/rally-ui.js?v=14.0.0-771a67f01e"></script>
 <script src="src/mp/avatar-badge.js?v=14.0.0-fcad52fa55"></script>
 <script src="src/mp/friends-ui.js?v=14.0.0-1c4cbdd9fc"></script>
     <script src="src/mp/player-card.js?v=14.0.0-4d1e5e9c69"></script>
     <script src="src/mp/squad-ui.js?v=14.0.0-48313fa356"></script>
-<script src="src/mp/ui.js?v=14.0.0-44c64b396a"></script>
-<script src="src/mp/index.js?v=14.0.0-7e8cf98b00"></script>
+<script src="src/mp/ui.js?v=14.0.0-58eee02477"></script>
+<script src="src/mp/index.js?v=14.0.0-33905c2e00"></script>
 <script src="lobby-hub.js?v=14.0.0-a03853acf6"></script>
 <script src="character-indicator.js?v=14.0.0-3f0685ce06"></script>
 <template id="canvas-entry-scripts">
-<script src="runner-2d.js?v=14.0.0-534ca0a95f"></script>
+<script src="runner-2d.js?v=14.0.0-e674dd8d8c"></script>
 <script src="rise-zones.js?v=14.0.0-5cbceb3d86"></script>
 <script src="rise-mechanisms.js?v=14.0.0-7c0f9f9333"></script>
 <script src="rise-falling-rocks.js?v=14.0.0-014a2d3a50"></script>
 <script src="rise-course.js?v=14.0.0-8c382c66d3"></script>
 <script src="rise-rockets.js?v=14.0.0-84fc5bbb91"></script>
 <script src="rise-backdrop.js?v=14.0.0-1b1b30ad79"></script>
-<script src="rise-render.js?v=14.0.0-8c714dd19c"></script>
+<script src="rise-render.js?v=14.0.0-e89858e342"></script>
 <script src="rise-upgrades.js?v=14.0.0-e56d79084c"></script>
 <script src="rise-perks.js?v=14.0.0-56b0b4a982"></script>
-<script src="rise-run.js?v=14.0.0-12b5048f2f"></script>
+<script src="rise-run.js?v=14.0.0-6edbc889e7"></script>
 <script src="rise-sound-events.js?v=14.0.0-96e9de95d1"></script>
 <script src="rise-upgrade-shelf.js?v=14.0.0-7790365758"></script>
 <script src="rise-debug.js?v=14.0.0-2ee159d1ee"></script>
@@ -6431,7 +6425,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     try {
         await loadOrderedClassicScript('curved-path-system.js?v=14.0.0-be0f5c541b', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-f7701a2e80', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-71fba73017', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);
