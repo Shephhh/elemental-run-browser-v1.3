@@ -41,7 +41,7 @@
     <link rel="canonical" href="https://elementalrun.com/elemental-run-browser-v1.3/play.html">
     <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="manifest.webmanifest">
-    <link rel="preload" href="game-runtime.js?v=14.0.0-485aff1df4" as="script" fetchpriority="high">
+    <link rel="preload" href="game-runtime.js?v=14.0.0-75f528b8a5" as="script" fetchpriority="high">
     <link rel="modulepreload" href="vendor/three-r185-bridge.js?v=14.0.0-5687c3a6bc">
     <link rel="modulepreload" href="vendor/three.module.min.js">
     <link rel="modulepreload" href="vendor/three.core.min.js">
@@ -6257,7 +6257,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="render-tuning.js?v=14.0.0-c66805e3bc"></script>
 <script src="graphics-engine.js?v=14.0.0-0075559861"></script>
 <script src="mobile-input.js?v=14.0.0-d3ec00ed93"></script>
-<script src="audio-system.js?v=14.0.0-f478f2ffce"></script>
+<script src="audio-system.js?v=14.0.0-3392cea822"></script>
 <script src="level-system.js?v=14.0.0-487121e8de"></script>
 <script src="campaign-run.js?v=14.0.0-ea3a2f58d8"></script>
 <script src="level-ghost-system.js?v=14.0.0-e7df07b6f1"></script>
@@ -6286,9 +6286,9 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
 <script src="park-editor.js?v=14.0.0-ec42a0ecce"></script>
 <script src="creative-workshop.js?v=14.0.0-5ba4666184"></script>
 <script src="src/creative/resources.js?v=14.0.0-05f5904d53"></script>
-<script src="src/creative/runtime.js?v=14.0.0-8a6b5cadfc"></script>
+<script src="src/creative/runtime.js?v=14.0.0-42cf14d087"></script>
 <script src="src/creative/home/furniture-3d.js?v=14.0.0-a04608b42c"></script>
-<script src="src/creative/home/view-3d.js?v=14.0.0-1a9cee1d57"></script>
+<script src="src/creative/home/view-3d.js?v=14.0.0-66bd7dcd7c"></script>
 <script src="src/creative/park/spatial.js?v=14.0.0-98355159d1"></script>
 <script src="src/creative/park/art.js?v=14.0.0-a2d7af3369"></script>
 <script src="src/creative/park/studio.js?v=14.0.0-94fc80e0fd"></script>
@@ -6381,7 +6381,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     <script src="src/mp/squad-ui.js?v=14.0.0-48313fa356"></script>
 <script src="src/mp/ui.js?v=14.0.0-3127b22c40"></script>
 <script src="src/mp/index.js?v=14.0.0-33905c2e00"></script>
-<script src="lobby-hub.js?v=14.0.0-77b10e17f5"></script>
+<script src="lobby-hub.js?v=14.0.0-137e322687"></script>
 <script src="character-indicator.js?v=14.0.0-3f0685ce06"></script>
 <template id="canvas-entry-scripts">
 <script src="runner-2d.js?v=14.0.0-7f21723552"></script>
@@ -6458,7 +6458,7 @@ body #pause-settings-root .settings-card-desc{display:block!important;margin-top
     try {
         await loadOrderedClassicScript('curved-path-system.js?v=14.0.0-be0f5c541b', 'elemental-curved-path-runtime');
         if (!window.ElementalCurvedPathSystem) throw new Error('Curved path system did not initialize.');
-        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-485aff1df4', 'elemental-game-runtime');
+        await loadOrderedClassicScript('game-runtime.js?v=14.0.0-75f528b8a5', 'elemental-game-runtime');
         if (window.__elementalEarlyBoot) window.__elementalEarlyBoot.runtimeLoaded = true;
     } catch (error) {
         console.error('[ELEMENTAL RUN] Three.js r185.1 bootstrap failed.', error);
